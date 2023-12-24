@@ -77,3 +77,7 @@ OPENAI_API_KEY=dummywhatever
 ```
 
 (if you change the default port in litellm configuration, be sure to also update your `.env`).
+
+## Credits
+
+Thanks to our [Discord community](https://discord.gg/HaqXugmxr9) members `@HeliosPrime`, `@Kujila` and `@Limenarity` for diving into, researching, and hacking GPT Pilot to make work (communicate with) the local LLMs. This tutorial is mostly based on the work they shared on GPT Pilot Discord channels.
