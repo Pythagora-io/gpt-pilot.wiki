@@ -20,6 +20,19 @@ If you can use gpt4 from the playground, double-check that the API key you paste
 
 If you're using an AI model other than GPT4, you've run into our compatibility issue (see *Do you support AI models other than OpenAI GPT4?* question).
 
+### I start GPT Pilot and get error like `TypeError: 'type' object is not subscriptable`
+
+Check that you're running Python 3.9 or later. If you have multiple Python installations on your system, GPT Pilot might have picked up the incorrect version. You can fix this by manually setting up Python virtual environment in `gpt-pilot/pilot-env` directory using your preferred version of Python:
+
+```
+cd '/install/path/of/gpt-pilot/`
+rm -rf pilot-env
+/path/to/correct/python3 -m venv pilot-env
+./pilot-env/bin/python -m pip -r requirements.txt
+```
+
+(on Windows it's the same, except it's easier to remove the pilot-env folder in File Explorer, you need to use '\' instead of '/' for paths, and you need to run 'pilot-env\Scripts\python.exe` instead of './pilot-env/bin/python').
+
 ### Can I use this for an existing project?
 
 Not yet. This is on our todo list, but currently you need to start the project with GPT Pilot. After finishing project with GPT Pilot, you are able to add additional features/changes to it, but at this moment you can't just open an existing project you built or downloaded from elsewhere and point GPT Pilot to it.
