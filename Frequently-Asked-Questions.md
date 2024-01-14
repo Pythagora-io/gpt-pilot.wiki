@@ -33,6 +33,10 @@ rm -rf pilot-env
 
 (on Windows it's the same, except it's easier to remove the pilot-env folder in File Explorer, you need to use '\' instead of '/' for paths, and you need to run 'pilot-env\Scripts\python.exe` instead of './pilot-env/bin/python').
 
+### I get the following error in the VSCode extension: "No module named dotenv"
+
+The Python virtual environment, which should have been automatically set up by VSCode installation, wasn't complete. You can do the same workaround as in the previous answer.
+
 ### Can I use this for an existing project?
 
 Not yet. This is on our todo list, but currently you need to start the project with GPT Pilot. After finishing project with GPT Pilot, you are able to add additional features/changes to it, but at this moment you can't just open an existing project you built or downloaded from elsewhere and point GPT Pilot to it.
