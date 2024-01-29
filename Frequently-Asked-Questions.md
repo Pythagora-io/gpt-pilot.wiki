@@ -41,13 +41,14 @@ The Python virtual environment, which should have been automatically set up by V
 
 Not yet. This is on our todo list, but currently you need to start the project with GPT Pilot. After finishing project with GPT Pilot, you are able to add additional features/changes to it, but at this moment you can't just open an existing project you built or downloaded from elsewhere and point GPT Pilot to it.
 
-### When starting, GPT Pilot asks me to ensure I have a list of technologies installed, what do I do?
-
-This list is a list of things GPT Pilot will use to build your app. This is a reminder for you to make sure you have the programming language, database, and other platform requirements (eg. nodejs, python, php, mongodb, etc..) already installed so it can start building the app. You don't need to install (python or node or php....) packages, these will be installed by GPT Pilot as part of the process.
-
 ### GPT Pilot is very slow and eats tokens like there's no tomorrow, why?
 
-GPT Pilot currently gets slower the more files you have in your project. This is especially noticable if you're using a framework that creates a bunch of files when initializing the project (eg. react, laravel, django,...). This is a known issue and we're working on it.
+GPT Pilot currently gets slower the more files you have in your project. This is especially noticable if you're using a framework that creates a bunch of files when initializing the project (eg. react, laravel, django,...).
+
+### I got `TokenLimitError`, how to work around it?
+
+GPT Pilot sends project files to the LLM. If you have large text files in your project, GPT Pilot might pick them up and trigger this error. TO avoid this, you can list those files (or folders) in `IGNORE_PATHS` settings in your GPT Pilot `.env` settings file. Here's a [video tutorial how to ignore custom files in GPT Pilot](https://www.youtube.com/watch?v=GMch80e69nQ). Note that you can also ignore files by extension, eg by adding `*.log`. You can see the default ignores in [`pilot/const/common.py`](https://github.com/Pythagora-io/gpt-pilot/blob/main/pilot/const/common.py#L24) file in GPT Pilot source code.
+
 
 ### This rocks! Can I buy you coffee?
 
