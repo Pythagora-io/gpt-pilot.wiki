@@ -52,5 +52,5 @@ GPT Pilot sends project files to the LLM. If you have large text files in your p
 
 ### This rocks! Can I buy you coffee?
 
-Thanks! The best way to help right now is to tell your friends about GPT Pilot and help spread the word about us!
+Thanks! The best way to help right now is to tell your friends about GPT Pilot, help spread the word about us, and be active in our Discord community!
 
