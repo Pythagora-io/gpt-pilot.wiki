@@ -1,4 +1,4 @@
-These are some of the most asked questions about GPT Pilot. If you don't find an answer here, [try asking in our Discord community](https://discord.gg/HaqXugmxr9).
+These are some of the most asked questions about GPT Pilot. If you don't find an answer here, [try asking in our Discord community](https://discord.gg/HaqXugmxr9). Also check out our [video tutorials](https://www.youtube.com/watch?v=nlI7a20RPoE&list=PLbi3WiEeXr2wdppQ575zSLbcORou-Lxd1).
 
 ### Do you support AI models other than OpenAI GPT4?
 
