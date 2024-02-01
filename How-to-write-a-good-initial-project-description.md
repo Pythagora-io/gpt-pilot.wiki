@@ -1,5 +1,3 @@
-# How to write a good initial project description?
-
 The first step in creating an app with GPT Pilot is writing a project description that will lay out the foundation for GPT Pilot to break down the app development into tasks and then divide each task into smaller steps. Almost every LLM conversation GPT Pilot does starts with the project description so that the LLM has a high level overview of the app it's writing the code for.
 
 This is why a good project description will make it much easier for GPT Pilot to build your app from start to finish. A poorly written description might also lead to a fully developed application, but it will make it much harder for GPT Pilot to create individual features and will take much longer for the app to be developed. That is why more time spent on writing a good description will save you a lot of time down the road.
