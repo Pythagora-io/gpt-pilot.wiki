@@ -35,3 +35,31 @@ Here are some guidelines you can follow while writing a description:
 >     - “API Info” page that only shows the API key of the user.
 >     - “Buy credits” page that enables users to purchase more credits. This page should have 4 buttons with some common number of credits that users purchase (5000, 25000, 50000, and 100000 credits) and an input field where users can set a custom number of credits to purchase. Below, there should be a field that shows the total price for the selected credits and a button “Confirm” that will trigger a purchase. When the button is clicked, the user is sent to a Stripe page where they can enter their credit card details and pay.
 > 4. Frontend styling - use bootstrap for the styling and make sure that there is a sidebar with links to each of the pages listed and a header that shows the user that is logged in and a button to log out.
+
+***
+
+### Time tracker
+
+> Time-tracking web app for freelancers in node/express using MongoDB. For the UI, use Bootstrap and vanilla JS.
+>
+> Users must register (username + password, no email verification, no password recovery). Use session-based auth (no JWT).
+>
+> When user logs in, the home page shows "start" button and input field for task description. When the user enters the description and presses "start", the timer starts, the timer button switches to "stop" and elapsed time (0h0m0s, updated every second) is shown. When the user hits "stop", the time entry is saved to the database, the description field and elapsed time are reset and the timer button switches back to "start". There should be no simultaneous multiple entries for the same user.
+>
+> The home page also shows 10 most recent time entries and a "Show all" link to the separate "Reports" page.
+>
+> The reports page has a list of all time entries for a specific date range. The user can select start and stop date (assume from midnight to midnight, time zones can be ignored, always assume local time), default is current month (month to date). When the user changes the time entries and clicks "show", the list of entries is updated as per the selection. The reports page should also show a simple bar chart of time per day, with days in the selected range on the X axis, and total time per day on the Y axis. The reports page should also support downloading the list of time entries in CSV format with "date", "start_time", "stop_time", and "description" columns.  Use 24h format for start-time and end time, and use "YYYY-MM-DD" format for the date.  Always assume local timezone (ignore timezones).
+>
+> Different users are completely separate (each only sees their own data), no need for multiple roles, admins, etc. Users can edit and delete time entries after they're saved to the database (only on the main page, not in the Reports page).
+>
+> Use the following project structure:
+> 
+> * main file should be called `server.js`
+> * all database models should be in `models/` directory
+> * all routes that respond with HTML should be in `routes/` directory
+> * all API endpoints (routes that take and/or respond with JSON and are used by frontend JS) should be in `routes/api/` directory.
+> * all templates should be in `views/` directory - use EJS as a template language.
+> * all configuration parameters (port, session secret, database url) should be defined in `env` file and loaded via `dotenv`.
+> 
+> The UI must be simple, responsive, have header (with text logo, and navbar for page navigation and logout). Use Boostrap for styling.
+
