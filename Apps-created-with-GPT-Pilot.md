@@ -5,7 +5,7 @@ OpenAI Playground on steroids – it enables you to load a conversation from a J
 - Time spent to create this: \~2 days
 - OpenAI tokens spent: \~1.6M ($50)
 - [Github repo](https://github.com/Pythagora-io/pythagora-prompt-lab)
-- [Video overview]()
+- [Video overview](https://youtu.be/UXhC4nx0pvs)
 
 ---
 
@@ -16,7 +16,7 @@ I’ve been releasing open-source projects for years now, and I always wanted to
 - Time spent to create this: 6 hours
 - OpenAI tokens spent: \~400k ($12)
 - [Github repo](https://github.com/Pythagora-io/star-history)
-- [Overview video link]()
+- [Overview video link](https://youtu.be/mjc4vnlLz3M)
 
 ---
 
@@ -27,7 +27,7 @@ This is also one app we use internally to analyze a local SQLite database. It pu
 - Time spent to create this: \~2 days
 - OpenAI tokens spent: \~1.2M ($38)
 - [Github repo](https://github.com/Pythagora-io/gpt-pilot-db-analysis-tool)
-- [Video overview]()
+- [Video overview](https://youtu.be/gKgswTm5tFo)
 
 ---
 
@@ -38,4 +38,4 @@ Code Whisper is one fun project that we made up as an example to showcase. The i
 - Time spent to create this: 7 hours
 - OpenAI tokens spent: \~460k ($14)
 - [Github repo](https://github.com/Pythagora-io/code-whisperer)
-- [Video overview]()
+- [Video overview](https://youtu.be/8qzq6F5DtyE)
