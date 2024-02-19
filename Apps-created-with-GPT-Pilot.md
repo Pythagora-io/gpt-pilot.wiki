@@ -1,5 +1,3 @@
-# Apps created with GPT Pilot
-
 ## Prompt Lab ([DEMO](https://prompt-lab.examples.pythagora.ai/))
 
 This is like OpenAI Playground on steroids - it enables you to load a conversation from a JSON array or enter it manually, run the conversation with GPT-4 X number of times (we use this when we engineer a prompt and want to see how it behaves on many different examples), save the conversation to the database and load it back in.
