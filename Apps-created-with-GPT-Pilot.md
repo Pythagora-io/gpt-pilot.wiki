@@ -39,3 +39,14 @@ Code Whisper is one fun project that we made up as an example to showcase. The i
 - OpenAI tokens spent: \~460k ($14)
 - [Github repo](https://github.com/Pythagora-io/code-whisperer)
 - [Video overview](https://youtu.be/8qzq6F5DtyE)
+
+---
+
+## Vanish Talk ([DEMO](https://vanish-talk.examples.pythagora.ai/))
+
+Vanish Talk is a sample app created to showcase real time messaging features but so it's not too easy, other features are added. It has the ability to authenticate the user, send verification email, create real time chatting room with or without a password, join any open room, and has a cronjob running that deletes all the messages every hour.
+
+- Time spent to create this: 4 hours
+- OpenAI tokens spent: \~330k ($10)
+- [Github repo](https://github.com/Pythagora-io/vanish-talk)
+- [Video overview](https://youtu.be/ZOYsEzI8cjI)
