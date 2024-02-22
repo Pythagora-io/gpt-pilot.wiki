@@ -31,7 +31,7 @@ This is also one app we use internally to analyze a local SQLite database. It pu
 
 ---
 
-## Code Whisperer ([DEMO](https://gpt-pilot-db-looker.examples.pythagora.ai/))
+## Code Whisperer ([DEMO](https://code-whisperer.examples.pythagora.ai/))
 
 Code Whisper is one fun project that we made up as an example to showcase. The idea is that you can use it to ask the LLM questions about your codebase. You paste in the link to a public Github repo; it scrapes the code from Github, chunks it, sends it to the LLM for analysis that creates a description about what the code does and saves the descriptions into the database. Then, you can ask the app a question about the codebase and the codebase shows you the response. In the demo, we’re using GPT-3.5.
 
