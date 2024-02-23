@@ -1,3 +1,14 @@
+## Code Whisperer ([DEMO](https://code-whisperer.examples.pythagora.ai/))
+
+Code Whisper is one fun project that we made up as an example to showcase. The idea is that you can use it to ask the LLM questions about your codebase. You paste in the link to a public Github repo; it scrapes the code from Github, chunks it, sends it to the LLM for analysis that creates a description about what the code does and saves the descriptions into the database. Then, you can ask the app a question about the codebase and the codebase shows you the response. In the demo, we’re using GPT-3.5.
+
+- Time spent to create this: 7 hours
+- OpenAI tokens spent: \~460k ($14)
+- [Github repo](https://github.com/Pythagora-io/code-whisperer)
+- [Video overview](https://youtu.be/8qzq6F5DtyE)
+
+---
+
 ## Prompt Lab ([DEMO](https://prompt-lab.examples.pythagora.ai/))
 
 OpenAI Playground on steroids – it enables you to load a conversation from a JSON array or enter it manually, run the conversation with the LLM an X number of times, save the conversation to the database, and load it back in. We actually use this app when we engineer a prompt and want to see how it behaves. The playground is not good enough because it’s time consuming to repetitively rerun a single prompt. Rather, we choose how many times we want to run it and let the app run the prompt repeatedly. Once it’s finished, we can go into analyzing the results. This might be useful for people who are building an AI app and need to optimize their prompts.
@@ -28,17 +39,6 @@ This is also one app we use internally to analyze a local SQLite database. It pu
 - OpenAI tokens spent: \~1.2M ($38)
 - [Github repo](https://github.com/Pythagora-io/gpt-pilot-db-analysis-tool)
 - [Video overview](https://youtu.be/gKgswTm5tFo)
-
----
-
-## Code Whisperer ([DEMO](https://code-whisperer.examples.pythagora.ai/))
-
-Code Whisper is one fun project that we made up as an example to showcase. The idea is that you can use it to ask the LLM questions about your codebase. You paste in the link to a public Github repo; it scrapes the code from Github, chunks it, sends it to the LLM for analysis that creates a description about what the code does and saves the descriptions into the database. Then, you can ask the app a question about the codebase and the codebase shows you the response. In the demo, we’re using GPT-3.5.
-
-- Time spent to create this: 7 hours
-- OpenAI tokens spent: \~460k ($14)
-- [Github repo](https://github.com/Pythagora-io/code-whisperer)
-- [Video overview](https://youtu.be/8qzq6F5DtyE)
 
 ---
 
