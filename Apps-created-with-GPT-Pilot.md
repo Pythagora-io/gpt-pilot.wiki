@@ -3,7 +3,6 @@
 Code Whisper is one fun project that we made up as an example to showcase. The idea is that you can use it to ask the LLM questions about your codebase. You paste in the link to a public Github repo; it scrapes the code from Github, chunks it, sends it to the LLM for analysis that creates a description about what the code does and saves the descriptions into the database. Then, you can ask the app a question about the codebase and the codebase shows you the response. In the demo, we’re using GPT-3.5.
 
 - Time spent to create this: 7 hours
-- OpenAI tokens spent: \~460k ($14)
 - [Github repo](https://github.com/Pythagora-io/code-whisperer)
 - [Video overview](https://youtu.be/8qzq6F5DtyE)
 
@@ -14,7 +13,6 @@ Code Whisper is one fun project that we made up as an example to showcase. The i
 OpenAI Playground on steroids – it enables you to load a conversation from a JSON array or enter it manually, run the conversation with the LLM an X number of times, save the conversation to the database, and load it back in. We actually use this app when we engineer a prompt and want to see how it behaves. The playground is not good enough because it’s time consuming to repetitively rerun a single prompt. Rather, we choose how many times we want to run it and let the app run the prompt repeatedly. Once it’s finished, we can go into analyzing the results. This might be useful for people who are building an AI app and need to optimize their prompts.
 
 - Time spent to create this: \~2 days
-- OpenAI tokens spent: \~1.6M ($50)
 - [Github repo](https://github.com/Pythagora-io/pythagora-prompt-lab)
 - [Video overview](https://youtu.be/UXhC4nx0pvs)
 
@@ -25,7 +23,6 @@ OpenAI Playground on steroids – it enables you to load a conversation from a J
 I’ve been releasing open-source projects for years now, and I always wanted to check how fast is my Github repo growing by comparing it to some other successful repositories on https://star-history.com/. The problem is that on Star History, I’m not able to zoom into the graph, so a new repo that has 1000 stars cannot be compared with a big repo that has 50.000 because you can’t see how the bigger repo does in it’s beginning. So, I asked GPT Pilot to build this functionality. It scrapes Github repos for stargazers, saves them into the database, plots them on a graph, and enables the graph to be zoomed in and out.
 
 - Time spent to create this: 6 hours
-- OpenAI tokens spent: \~400k ($12)
 - [Github repo](https://github.com/Pythagora-io/star-history)
 - [Overview video link](https://youtu.be/mjc4vnlLz3M)
 
@@ -36,7 +33,6 @@ I’ve been releasing open-source projects for years now, and I always wanted to
 This is also one app we use internally to analyze a local SQLite database. It pulls the data from the database in a format that’s very specific to the GPT Pilot database structure, but it can easily be modified to fit other structures. It reads and uploads your SQLite database, splits the rows by the specific field, unpacks the rows into values, loads the LLM conversation data into a form, and enables you to simply change one of the messages and submit the LLM request to GPT-4 to see how the results will look like. This way, we can analyze the conversations that GPT Pilot’s agents have with the LLM and easily try what would happen if the prompts were different.
 
 - Time spent to create this: \~2 days
-- OpenAI tokens spent: \~1.2M ($38)
 - [Github repo](https://github.com/Pythagora-io/gpt-pilot-db-analysis-tool)
 - [Video overview](https://youtu.be/gKgswTm5tFo)
 
@@ -47,6 +43,5 @@ This is also one app we use internally to analyze a local SQLite database. It pu
 Vanish Talk is a sample app created to showcase real time messaging features but so it's not too easy, other features are added. It has the ability to authenticate the user, send verification email, create real time chatting room with or without a password, join any open room, and has a cronjob running that deletes all the messages every hour.
 
 - Time spent to create this: 4 hours
-- OpenAI tokens spent: \~330k ($10)
 - [Github repo](https://github.com/Pythagora-io/vanish-talk)
 - [Video overview](https://youtu.be/ZOYsEzI8cjI)
