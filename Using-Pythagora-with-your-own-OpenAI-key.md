@@ -9,7 +9,7 @@ Here's how you can use Pythagora VisualStudio Code extension with your own OpenA
 3. Open VisualStudio Code, start Pythagora, go to settings and you should see the message *You're using your own OpenAI key*
 4. That's it!
 
-### Using Pythagora
+### Using Pythagora keys
 
 If you're currently using your own keys and would like to subscribe to Pythagora and use its managed keys instead, just do the reverse:
 
