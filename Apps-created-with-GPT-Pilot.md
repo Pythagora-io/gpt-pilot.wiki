@@ -8,6 +8,15 @@ Code Whisper is one fun project that we made up as an example to showcase. The i
 
 ---
 
+## GPT Optimizely ([DEMO]())
+This is a platform that enables users to do A/B testing for websites, allowing them to experiment with different versions of their web pages to determine which one performs better in terms of user engagement and conversions. For each user, it creates a JS snippet that the user adds to their website. Then, whenever the user creates a new test and picks which HTML elements they want to test, GPTOptimizely will inject A and B versions of the elements to half of the users. Then, it will track a click event on each version and display the results in the dashboard.
+
+- Time spent to create this: \~2 days
+- [Github repo](https://github.com/Pythagora-io/gpt-optimizely)
+- [Video overview](https://youtu.be/RjZ9YJW6jos)
+
+---
+
 ## Prompt Lab ([DEMO](https://prompt-lab.examples.pythagora.ai/))
 
 OpenAI Playground on steroids – it enables you to load a conversation from a JSON array or enter it manually, run the conversation with the LLM an X number of times, save the conversation to the database, and load it back in. We actually use this app when we engineer a prompt and want to see how it behaves. The playground is not good enough because it’s time consuming to repetitively rerun a single prompt. Rather, we choose how many times we want to run it and let the app run the prompt repeatedly. Once it’s finished, we can go into analyzing the results. This might be useful for people who are building an AI app and need to optimize their prompts.
