@@ -13,7 +13,7 @@ This is a platform that enables users to do A/B testing for websites, allowing t
 
 - Time spent to create this: \~2 days
 - [Github repo](https://github.com/Pythagora-io/gpt-optimizely)
-- [Video overview](https://youtu.be/RjZ9YJW6jos)
+- [Video overview](https://www.youtube.com/watch?v=U2QXHyVY6Hw)
 
 ---
 
