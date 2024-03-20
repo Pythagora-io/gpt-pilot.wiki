@@ -17,3 +17,5 @@ If you're currently using your own keys and would like to subscribe to Pythagora
 2. Edit `.env` file in your GPT Pilot installation folder and comment out `OPENAI_KEY` and `OPENAI_ENDPOINT` settings
 3. Open VisualStudio Code, start Pythagora, go to settings and you should see the message *You're on free trial* or *Your free trial has expired*, and a *Subscribe to Pythagora* button
 4. Clicking the button will send you an email with available plans. Once you subscribe to any of them, the settings panel in Pythagora extension will update to *You're using Pythagora Pro* or similar message (depending on the exact plan you choose)
+
+*NOTE*: Your GPT Pilot installation folder is the folder you selected to install GPT Pilot in when you set up Pythagora. It is visible in Pythagora settings. For example if this folder is `/Users/me/Projects/`, then there should be a GPT Pilot installation in `/users/me/Projects/gpt-pilot`, and the `.env` file you need to modify is in `/Users/me/Projects/gpt-pilot/pilot/.env`.
