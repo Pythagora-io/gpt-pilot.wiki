@@ -5,7 +5,7 @@ If you have your own OpenAI API key, you can easily use it with Pythagora Visual
 Here's how you can use Pythagora VisualStudio Code extension with your own OpenAI API key:
 
 1. Close VisualStudio Code
-2. Edit `.env` file in your GPT Pilot installation folder to set `OPENAI_KEY` and `OPENAI_ENDPOINT` to correct values
+2. Edit `.env` file in your GPT Pilot installation folder to set `OPENAI_API_KEY` and `OPENAI_ENDPOINT` to correct values
 3. Open VisualStudio Code, start Pythagora, go to settings and you should see the message *You're using your own OpenAI key*
 4. That's it!
 
@@ -14,7 +14,7 @@ Here's how you can use Pythagora VisualStudio Code extension with your own OpenA
 If you're currently using your own keys and would like to subscribe to Pythagora and use its managed keys instead, just do the reverse:
 
 1. Close VisualStudio Code
-2. Edit `.env` file in your GPT Pilot installation folder and comment out `OPENAI_KEY` and `OPENAI_ENDPOINT` settings
+2. Edit `.env` file in your GPT Pilot installation folder and comment out `OPENAI_API_KEY` and `OPENAI_ENDPOINT` settings
 3. Open VisualStudio Code, start Pythagora, go to settings and you should see the message *You're on free trial* or *Your free trial has expired*, and a *Subscribe to Pythagora* button
 4. Clicking the button will send you an email with available plans. Once you subscribe to any of them, the settings panel in Pythagora extension will update to *You're using Pythagora Pro* or similar message (depending on the exact plan you choose)
 
