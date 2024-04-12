@@ -1,3 +1,13 @@
+## EchoSphere (Demo coming soon)
+
+EchoSphere is basically a Reddit clone and has ~5000 LOC. We created a [poll on Reddit](https://www.reddit.com/r/webdev/comments/1b1g4n4/what_kind_of_a_web_app_would_you_consider/) to see what kind of an app people would want to see that would demonstrate capabilities of AI coding agents. The results were very consistent and it did lead us to focus more on expanding GPT Pilot to create apps with more features rather than smaller apps with more complexity. Currently, this is an app with most features that we built internally.
+
+- Time spent to create this: 60 hours
+- [Github repo](https://github.com/Pythagora-io/echo-sphere)
+- Video overview coming soon
+
+---
+
 ## Code Chat ([DEMO](https://code-whisperer.examples.pythagora.ai/))
 
 Code Chat is one fun project that we made up as an example to showcase. The idea is that you can use it to ask the LLM questions about your codebase. You paste in the link to a public Github repo; it scrapes the code from Github, chunks it, sends it to the LLM for analysis that creates a description about what the code does and saves the descriptions into the database. Then, you can ask the app a question about the codebase and the codebase shows you the response. In the demo, we’re using GPT-3.5.
