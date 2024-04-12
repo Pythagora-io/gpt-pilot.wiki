@@ -1,9 +1,9 @@
-## Code Whisperer ([DEMO](https://code-whisperer.examples.pythagora.ai/))
+## Code Chat ([DEMO](https://code-whisperer.examples.pythagora.ai/))
 
-Code Whisper is one fun project that we made up as an example to showcase. The idea is that you can use it to ask the LLM questions about your codebase. You paste in the link to a public Github repo; it scrapes the code from Github, chunks it, sends it to the LLM for analysis that creates a description about what the code does and saves the descriptions into the database. Then, you can ask the app a question about the codebase and the codebase shows you the response. In the demo, we’re using GPT-3.5.
+Code Chat is one fun project that we made up as an example to showcase. The idea is that you can use it to ask the LLM questions about your codebase. You paste in the link to a public Github repo; it scrapes the code from Github, chunks it, sends it to the LLM for analysis that creates a description about what the code does and saves the descriptions into the database. Then, you can ask the app a question about the codebase and the codebase shows you the response. In the demo, we’re using GPT-3.5.
 
 - Time spent to create this: 7 hours
-- [Github repo](https://github.com/Pythagora-io/code-whisperer)
+- [Github repo](https://github.com/Pythagora-io/code-chat)
 - [Video overview](https://youtu.be/8qzq6F5DtyE)
 
 ---
