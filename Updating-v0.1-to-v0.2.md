@@ -1,4 +1,4 @@
-# Updating v0.1 to v0.2
+## Updating v0.1 to v0.2
 Here are the steps on how to update your GPT Pilot to v0.2:
 
 1. Update your Pythagora extension to v0.2.x
@@ -8,7 +8,7 @@ Here are the steps on how to update your GPT Pilot to v0.2:
 5. Open Pythagora extension settings and verify that both Pythagora and GPT Pilot are version v0.2.x
 
 
-# Transfering project from v0.1 to v0.2
+## Transfering project from v0.1 to v0.2
 Run command (don't forget to change path):
 
 `venv/bin/python main.py --import-v0 /path/to/original/gpt-pilot/pilot/gpt-pilot`
