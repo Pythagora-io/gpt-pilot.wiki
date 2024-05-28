@@ -1,5 +1,5 @@
 ## Updating v0.1 to v0.2
-Here are the steps on how to update your GPT Pilot to v0.2:
+Here are the steps on how to update your Pythagora extension and GPT Pilot to v0.2:
 
 1. Update your Pythagora extension to v0.2.x
 2. Reload extension
