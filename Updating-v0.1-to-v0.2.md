@@ -1,14 +1,11 @@
-## Updating v0.1 to v0.2
-Here are the steps on how to update your Pythagora extension and GPT Pilot to v0.2:
+## Automatic upgrade using our VisualStudio Code extension
 
-1. Update your Pythagora extension to v0.2.x
-2. Reload extension
-3. Open Pythagora extension settings (cogwheel in the top right corner) and change the installation path to a new empty folder
-4. Auto installation of GPT Pilot v0.2 will start
-5. Open Pythagora extension settings and verify that both Pythagora and GPT Pilot are version v0.2.x
+If you're using [the Pythagora VisualStudioCode extension](https://marketplace.visualstudio.com/items?itemName=PythagoraTechnologies.gpt-pilot-vs-code&ssr=false#overview), once the extension updates to 0.2.x version, it will automatically update core to 0.2.x as well, and convert the database to the new format and import any keys/settings.
 
+If this fails for any reason or you're not using VSCode, here's how you can do that manually:
 
 ## Transfering project from v0.1 to v0.2
+
 Run command (don't forget to change path):
 
 `venv/bin/python main.py --import-v0 /path/to/original/gpt-pilot/pilot/gpt-pilot`
