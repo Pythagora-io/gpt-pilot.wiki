@@ -23,6 +23,13 @@ If you're using the latest version of GPT Pilot, it stores the configuration in 
         "api_key": "dummy-key",
         "connect_timeout": 60.0,
         "read_timeout": 10.0
+      },
+      "agent": {
+        "default": {
+          "provider": "openai",
+          "model": "your-local-model",
+        },
+        ...
       }
     }
     ```
@@ -71,11 +78,20 @@ The extension currently doesn't allow changing the endpoint/key settings so it c
 Then edit the `config.json` in GPT Pilot directory to set:
 
 ```
-"openai": {
-  "base_url": "http://localhost:1234/v1/",
-  "api_key": "dummy",
-  "connect_timeout": 60.0,
-  "read_timeout": 10.0
+"llm": {
+  "openai": {
+    "base_url": "http://localhost:1234/v1/",
+    "api_key": "dummy",
+    "connect_timeout": 60.0,
+    "read_timeout": 10.0
+  }
+},
+"agent": {
+  "default": {
+    "provider": "openai",
+    "model": "your-local-model",
+   },
+   ...
 }
 ```
 
@@ -104,11 +120,20 @@ litellm --model yourmodel --drop_params
 Then edit the `config.json` in GPT Pilot directory to set:
 
 ```
-"openai": {
-  "base_url": "http://0.0.0.0:8000/",
-  "api_key": "dummy",
-  "connect_timeout": 60.0,
-  "read_timeout": 10.0
+"llm": {
+  "openai": {
+    "base_url": "http://0.0.0.0:8000/",
+    "api_key": "dummy",
+    "connect_timeout": 60.0,
+    "read_timeout": 10.0
+  },
+},
+"agent": {
+  "default": {
+    "provider": "openai",
+    "model": "your-local-model",
+   },
+   ...
 }
 ```
 
