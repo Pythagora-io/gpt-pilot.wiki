@@ -5,7 +5,16 @@ If you have your own OpenAI API key, you can easily use it with Pythagora Visual
 Here's how you can use Pythagora VisualStudio Code extension with your own OpenAI API key:
 
 1. Close VisualStudio Code
-2. Edit `.env` file in your GPT Pilot installation folder to set `OPENAI_API_KEY` and `OPENAI_ENDPOINT` to correct values
+2. Edit `config.json` file in your GPT Pilot installation folder and in `llm.openai` section, change `api_key` from `null` to your API key, for example:
+    ```
+    "llm": {
+      "openai": {
+        "base_url": null,
+        "api_key": "sk-your-api-key",
+        ...
+    ```
+
+3. If there's no `config.json` file, that means you're on an older version of GPT Pilot (0.1.x) and you'll need to modify `pilot/.env` file instead and set `OPENAI_API_KEY` to correct value)
 3. Open VisualStudio Code, start Pythagora, go to settings and you should see the message *You're using your own OpenAI key*
 4. That's it!
 
@@ -14,8 +23,8 @@ Here's how you can use Pythagora VisualStudio Code extension with your own OpenA
 If you're currently using your own keys and would like to subscribe to Pythagora and use its managed keys instead, just do the reverse:
 
 1. Close VisualStudio Code
-2. Edit `.env` file in your GPT Pilot installation folder and comment out `OPENAI_API_KEY` and `OPENAI_ENDPOINT` settings
+2. Edit the `config.json` file in your GPT Pilot installation folder and set `llm.openai.api_key` to `null`
 3. Open VisualStudio Code, start Pythagora, go to settings and you should see the message *You're on free trial* or *Your free trial has expired*, and a *Subscribe to Pythagora* button
 4. Clicking the button will send you an email with available plans. Once you subscribe to any of them, the settings panel in Pythagora extension will update to *You're using Pythagora Pro* or similar message (depending on the exact plan you choose)
 
-*NOTE*: Your GPT Pilot installation folder is the folder you selected to install GPT Pilot in when you set up Pythagora. It is visible in Pythagora settings. For example if this folder is `/Users/me/Projects/`, then there should be a GPT Pilot installation in `/users/me/Projects/gpt-pilot`, and the `.env` file you need to modify is in `/Users/me/Projects/gpt-pilot/pilot/.env`.
+*NOTE*: Your GPT Pilot installation folder is the folder you selected to install GPT Pilot in when you set up Pythagora. It is visible in Pythagora settings. For example if this folder is `/Users/me/Projects/`, then there should be a GPT Pilot installation in `/users/me/Projects/gpt-pilot`, and the `config.json` file you need to modify is in `/Users/me/Projects/gpt-pilot/config.json`.
