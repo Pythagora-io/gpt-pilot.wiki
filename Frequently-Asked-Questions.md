@@ -24,25 +24,38 @@ If you're using an AI model other than GPT4, you've run into our compatibility i
 Check that you're running Python 3.9 or later. If you have multiple Python installations on your system, GPT Pilot might have picked up the incorrect version. You can fix this by manually setting up Python virtual environment in `gpt-pilot/pilot-env` directory using your preferred version of Python:
 ```
 cd '/install/path/of/gpt-pilot/`
-rm -rf pilot-env
-/path/to/correct/python3 -m venv pilot-env
-./pilot-env/bin/python -m pip -r requirements.txt
+rm -rf pilot-env venv
+/path/to/correct/python3 -m venv venv
+./venv/bin/python -m pip -r requirements.txt
 ```
-(on Windows it's the same, except it's easier to remove the pilot-env folder in File Explorer, you need to use '\' instead of '/' for paths, and you need to run 'pilot-env\Scripts\python.exe` instead of './pilot-env/bin/python').
+(on Windows it's the same, except it's easier to remove the pilot-env folder in File Explorer, you need to use '\' instead of '/' for paths, and you need to run 'pilot-env\Scripts\python.exe` instead of './venv/bin/python').
 
 
 ## I get the following error in the VSCode extension: "No module named dotenv"
 The Python virtual environment, which should have been automatically set up by VSCode installation, wasn't complete. You can do the same workaround as in the previous answer.
 
 ## Can I use this for an existing project?
-Not yet. This is on our todo list, but currently you need to start the project with GPT Pilot. After finishing project with GPT Pilot, you are able to add additional features/changes to it, but at this moment you can't just open an existing project you built or downloaded from elsewhere and point GPT Pilot to it.
+Yes! As of version 0.2, GPT Pilot has **experimental** support for importing existing project. At the start of the project, when you're asked to provide project description, you can choose to import project instead. You'll need to copy the files to the specified directory (if using our VSCode extension, you just select the source folder), and then GPT Pilot will analyze the files and ask you what you want to add.
 
 ## GPT Pilot is very slow and eats tokens like there's no tomorrow, why?
 GPT Pilot currently gets slower the more files you have in your project. This is especially noticable if you're using a framework that creates a bunch of files when initializing the project (eg. react, laravel, django,...).
 
 ## I got `TokenLimitError`, how to work around it?
-GPT Pilot sends project files to the LLM. If you have large text files in your project, GPT Pilot might pick them up and trigger this error. TO avoid this, you can list those files (or folders) in `IGNORE_PATHS` settings in your GPT Pilot `.env` settings file. Here's a [video tutorial how to ignore custom files in GPT Pilot](https://www.youtube.com/watch?v=GMch80e69nQ). Note that you can also ignore files by extension, eg by adding `*.log`. You can see the default ignores in [`pilot/const/common.py`](https://github.com/Pythagora-io/gpt-pilot/blob/main/pilot/const/common.py#L24) file in GPT Pilot source code.
-
+GPT Pilot sends project files to the LLM. If you have large text files in your project, GPT Pilot might pick them up and trigger this error. TO avoid this, you can list those files (or folders) in `fs.ignore_paths` setting in your GPT Pilot `config.json` configuration file, like in this example:
+```
+{
+  ...
+  "fs": {
+    ...
+    "ignore_paths": [
+     ... // default files that are already ignored by Pythagora
+     // add additional ignore rules here, for example:
+    "*.log",
+    "*.lock"     
+    ]
+  }
+}
+```
 
 ## This rocks! Can I buy you coffee?
 Thanks! The best way to help right now is to tell your friends about GPT Pilot, help spread the word about us, and be active in our Discord community!
