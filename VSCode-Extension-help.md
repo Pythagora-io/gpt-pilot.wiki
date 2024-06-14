@@ -10,6 +10,10 @@ If you like GPT Pilot, or have more questions (or hit a problem), [join our frie
 
 ### How to use GPT Pilot like a Pro?
 
+Wiki
+- [How to write a good initial project description](https://github.com/Pythagora-io/gpt-pilot/wiki/How-to-write-a-good-initial-project-description)
+
+YouTube
 - [How to test and debug your app and provide better feedback to GPT Pilot](https://www.youtube.com/watch?v=6wfmR8pCPao&list=PLbi3WiEeXr2wdppQ575zSLbcORou-Lxd1&index=3)
 - [How to use VS Code debugger with GPT Pilot](https://www.youtube.com/watch?v=drK4wvKtNzE&list=PLbi3WiEeXr2wdppQ575zSLbcORou-Lxd1&index=4)
 - [How to set up VS Code debugger for GPT Pilot](https://www.youtube.com/watch?v=4D1lCKStvEc&list=PLbi3WiEeXr2wdppQ575zSLbcORou-Lxd1&index=5)
