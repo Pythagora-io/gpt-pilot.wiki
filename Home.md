@@ -16,6 +16,9 @@
 ## Extensions and Tools
 - [VSCode Extension help](https://github.com/Pythagora-io/gpt-pilot/wiki/VSCode-Extension-help)
 
+## Existing Projects
+- [Use Pythagora with an Existing Project](https://github.com/Pythagora-io/gpt-pilot/wiki/Use-Pythagora-with-an-Existing-Project)
+
 ## Help and Support
 - [Frequently Asked Questions](https://github.com/Pythagora-io/gpt-pilot/wiki/Frequently-Asked-Questions)
 - [Command Execution](https://github.com/Pythagora-io/gpt-pilot/wiki/Command-Execution)
