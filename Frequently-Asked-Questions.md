@@ -35,7 +35,7 @@ rm -rf pilot-env venv
 The Python virtual environment, which should have been automatically set up by VSCode installation, wasn't complete. You can do the same workaround as in the previous answer.
 
 ## Can I use this for an existing project?
-Yes! As of version 0.2, GPT Pilot has **experimental** support for importing existing project. At the start of the project, when you're asked to provide project description, you can choose to import project instead. You'll need to copy the files to the specified directory (if using our VSCode extension, you just select the source folder), and then GPT Pilot will analyze the files and ask you what you want to add.
+Yes! [More info available in this article](https://github.com/Pythagora-io/gpt-pilot/wiki/Use-Pythagora-with-an-Existing-Project).
 
 ## GPT Pilot is very slow and eats tokens like there's no tomorrow, why?
 GPT Pilot currently gets slower the more files you have in your project. This is especially noticeable if you're using a framework that creates a bunch of files when initializing the project (eg. react, laravel, django,...).
