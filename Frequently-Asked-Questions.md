@@ -38,7 +38,7 @@ The Python virtual environment, which should have been automatically set up by V
 Yes! As of version 0.2, GPT Pilot has **experimental** support for importing existing project. At the start of the project, when you're asked to provide project description, you can choose to import project instead. You'll need to copy the files to the specified directory (if using our VSCode extension, you just select the source folder), and then GPT Pilot will analyze the files and ask you what you want to add.
 
 ## GPT Pilot is very slow and eats tokens like there's no tomorrow, why?
-GPT Pilot currently gets slower the more files you have in your project. This is especially noticable if you're using a framework that creates a bunch of files when initializing the project (eg. react, laravel, django,...).
+GPT Pilot currently gets slower the more files you have in your project. This is especially noticeable if you're using a framework that creates a bunch of files when initializing the project (eg. react, laravel, django,...).
 
 ## I got `TokenLimitError`, how to work around it?
 GPT Pilot sends project files to the LLM. If you have large text files in your project, GPT Pilot might pick them up and trigger this error. TO avoid this, you can list those files (or folders) in `fs.ignore_paths` setting in your GPT Pilot `config.json` configuration file, like in this example:
