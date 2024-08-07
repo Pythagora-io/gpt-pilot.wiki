@@ -1,3 +1,5 @@
+Note: This is only applicable to users who want to use Pythagora with their own API key. Pythagora Pro users do not need to follow the steps below, as no API key is required for Pro users.
+
 To setup the Pythagora VS Code extension using your own API key:
 
 1 - Via the command line, clone the [GPT Pilot repo](https://github.com/Pythagora-io/gpt-pilot) using the command: `git clone https://github.com/Pythagora-io/gpt-pilot.git`
