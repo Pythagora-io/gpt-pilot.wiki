@@ -1,0 +1,23 @@
+To setup the Pythagora VS Code extension using your own API key:
+
+1 - Via the command line, clone the [GPT Pilot repo](https://github.com/Pythagora-io/gpt-pilot) using the command: `git clone https://github.com/Pythagora-io/gpt-pilot.git`
+
+2 - Inside the parent directory where GPT Pilot was cloned, go to GPT Pilot's directory: `cd gpt-pilot` 
+
+3 - Create a virtual environment: `python3 -m venv venv`
+
+4 - Activate the virtual environment: `source venv/bin/activate`. on Windows: `venv\Scripts\activate`
+
+5 - Install the dependencies: `pip install -r requirements.txt`
+
+6 - Copy the `example-config.json` file to create a `config.json` file: `cp example-config.json config.json`
+
+7 - Edit the new `config.json` file to include your own API keys, etc. The [Integrations Guides section](https://github.com/Pythagora-io/gpt-pilot/wiki#integration-guides) has config examples for the different LLM's.
+
+8 - Inside of VS Code, go to the Pythagora extension's settings page by clicking on the gear icon. Make sure the `GPT Pilot path` is pointing to the directory containing the cloned repo:
+
+<img src="https://p72.f4.n0.cdn.zight.com/items/6qu1m2J5/9237efc9-c0eb-449d-b407-9857e2579924.jpg" width="400">
+
+For example, if your parent directory is called `projects` and you clone GPT Pilot inside of `projects`, the `projects` directory will contain a subdirectory called `gpt-pilot`. In settings, the `GPT Pilot path` section will need to be changed to the `projects` directory.
+
+That's it! Pythagora's settings page should show that you're using your own API key. If the settings page still says `You are out of credit`, you may need to restart VS Code for the changes to be reflected on the settings page. 
