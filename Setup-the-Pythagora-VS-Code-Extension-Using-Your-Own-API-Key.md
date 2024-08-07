@@ -6,7 +6,7 @@ To setup the Pythagora VS Code extension using your own API key:
 
 3 - Create a virtual environment: `python3 -m venv venv`
 
-4 - Activate the virtual environment: `source venv/bin/activate`. on Windows: `venv\Scripts\activate`
+4 - Activate the virtual environment: `source venv/bin/activate`. For Windows users: `venv\Scripts\activate`
 
 5 - Install the dependencies: `pip install -r requirements.txt`
 
