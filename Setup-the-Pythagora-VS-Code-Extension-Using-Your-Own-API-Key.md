@@ -22,4 +22,4 @@ To setup the Pythagora VS Code extension using your own API key:
 
 For example, if your parent directory is called `projects` and you clone GPT Pilot inside of `projects`, the `projects` directory will contain a subdirectory called `gpt-pilot`. In settings, the `GPT Pilot path` section will need to be changed to the `projects` directory.
 
-That's it! Pythagora's settings page should show that you're using your own API key. If the settings page still says `You are out of credit`, you may need to restart VS Code for the changes to be reflected on the settings page. 
+That's it! Pythagora's settings page should show that you're using your own API key (e.g. `You're using your own Anthropic key.`). If the settings page still says `You are out of credit`, you may need to restart VS Code for the changes to be reflected on the settings page. 
