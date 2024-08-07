@@ -1,4 +1,4 @@
-Note: This is only applicable to users who want to use Pythagora with their own API key. Pythagora Pro users do not need to follow the steps below, as no API key is required for Pro users.
+_Note: This is only applicable to users who want to use Pythagora with their own API key. Pythagora Pro users do not need to follow the steps below, as no API key is required for Pro users._
 
 To setup the Pythagora VS Code extension using your own API key:
 
