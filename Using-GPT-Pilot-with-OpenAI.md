@@ -8,7 +8,7 @@ _Note: This article is for using GPT Pilot locally via the terminal. For info on
 
 3 - Edit the new `config.json` file's `llm` section and also remove the other providers that you're not using:
 
-```
+```json
 "llm": {
   "openai": {
     "base_url": "https://api.openai.com/v1/",
@@ -17,7 +17,7 @@ _Note: This article is for using GPT Pilot locally via the terminal. For info on
 
 4 - Update the `models` section of the `config.json` file for OpenAI (if not already set as `openai` by default). Note: This is example code, you'll need to double-check the [official OpenAI documentation](https://platform.openai.com/docs/models) for the most recent model info:
 
-```
+```json
 "agent": {
     "default": {
       "provider": "openai",
