@@ -14,7 +14,27 @@ To setup the Pythagora VS Code extension using your own API key:
 
 6 - Copy the `example-config.json` file to create a `config.json` file: `cp example-config.json config.json`
 
-7 - Edit the new `config.json` file to include your own API keys, etc. The [Integrations Guides section](https://github.com/Pythagora-io/gpt-pilot/wiki#integration-guides) has config examples for the different LLM's.
+7 - Edit the new `config.json` file to include the LLM you want to use and remove the other LLMs that you won't use. Then, add your own API keys, etc:
+
+For OpenAI, the `llm` section of the `config.json` file should have:  
+
+```
+"llm": {
+  "openai": {
+    "base_url": "https://api.openai.com/v1/",
+    "api_key": "sk-your-api-key",
+```
+
+For Anthropic:
+
+```
+"llm": {
+  "anthropic": {
+    "base_url": "https://api.anthropic.com/",
+    "api_key": "sk-your-api-key",
+```
+
+The [Integrations Guides section](https://github.com/Pythagora-io/gpt-pilot/wiki#integration-guides) has additional config examples for local LLM's, etc.
 
 8 - Inside of VS Code, go to the Pythagora extension's settings page by clicking on the gear icon. Make sure the `GPT Pilot path` is pointing to the directory containing the cloned repo:
 
