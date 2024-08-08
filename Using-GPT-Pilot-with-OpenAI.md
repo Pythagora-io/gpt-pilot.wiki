@@ -1,4 +1,4 @@
-_Note: This article is for using GPT Pilot locally via the terminal. For info on how to use your own API Key via the Pythagora VS Code extension, [read this article](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-the-Pythagora-VS-Code-extension-with-your-own-API-key)._
+_Note: This article is for using GPT Pilot locally via the terminal. For info on how to use your own API key via the Pythagora VS Code extension, [read this article](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-the-Pythagora-VS-Code-extension-with-your-own-API-key)._
 
 0 - Be sure to first follow the steps in [How to start using GPT Pilot](https://github.com/Pythagora-io/gpt-pilot?tab=readme-ov-file#how-to-start-using-gpt-pilot) from the GPT Pilot README to setup GPT Pilot via the terminal.
 
