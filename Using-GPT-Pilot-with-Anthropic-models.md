@@ -3,7 +3,7 @@ To use Anthropic, [you'll need their API key](https://console.anthropic.com). Th
 ```
 "llm": {
   "anthropic": {
-    "base_url": null,
+    "base_url": "https://api.anthropic.com/",
     "api_key": "your-anthropic-key",
     "connect_timeout": 60.0,
     "read_timeout": 10.0
