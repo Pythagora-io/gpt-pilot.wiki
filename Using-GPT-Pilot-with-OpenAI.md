@@ -6,7 +6,7 @@ _Note: This article is for using GPT Pilot locally via the terminal. For info on
 
 2 - If you haven't already, in your cloned GPT Pilot repo, make a copy of the `example-config.json` file and name it `config.json`.
 
-3 - Edit the new `config.json` file's `llm` section and remove the other providers that you're not using:
+3 - Edit the new `config.json` file's `llm` section and also remove the other providers that you're not using:
 
 ```
 "llm": {
