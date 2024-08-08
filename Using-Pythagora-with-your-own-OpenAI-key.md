@@ -5,7 +5,7 @@ If you have your own OpenAI API key, you can easily use it with Pythagora Visual
 Here's how you can use Pythagora VisualStudio Code extension with your own OpenAI API key:
 
 1. Close VisualStudio Code
-2. Edit `config.json` file in your GPT Pilot installation folder and in `llm.openai` section, change `api_key` from `null` to your API key. Then, change `base_url` for the LLM.
+2. Edit `config.json` file in your GPT Pilot installation folder and in `llm.openai` section, change `api_key` from `null` to your API key. Then, change `base_url` for the LLM:
 
 For OpenAI:
 
