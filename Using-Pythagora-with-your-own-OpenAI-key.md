@@ -5,14 +5,25 @@ If you have your own OpenAI API key, you can easily use it with Pythagora Visual
 Here's how you can use Pythagora VisualStudio Code extension with your own OpenAI API key:
 
 1. Close VisualStudio Code
-2. Edit `config.json` file in your GPT Pilot installation folder and in `llm.openai` section, change `api_key` from `null` to your API key, for example:
-    ```
-    "llm": {
-      "openai": {
-        "base_url": null,
-        "api_key": "sk-your-api-key",
-        ...
-    ```
+2. Edit `config.json` file in your GPT Pilot installation folder and in `llm.openai` section, change `api_key` from `null` to your API key. Then, change `base_url` for the LLM.
+
+For OpenAI:
+
+```
+"llm": {
+  "openai": {
+    "base_url": "https://api.openai.com/v1/",
+    "api_key": "sk-your-api-key",
+```
+
+For Anthropic:
+
+```
+"llm": {
+  "anthropic": {
+    "base_url": "https://api.anthropic.com/",
+    "api_key": "sk-your-api-key",
+```
 
 3. If there's no `config.json` file, that means you're on an older version of GPT Pilot (0.1.x) and you'll need to modify `pilot/.env` file instead and set `OPENAI_API_KEY` to correct value)
 3. Open VisualStudio Code, start Pythagora, go to settings and you should see the message *You're using your own OpenAI key*
