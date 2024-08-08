@@ -50,7 +50,7 @@ _Note: This article is for using GPT Pilot locally via the terminal. For info on
       "temperature": 0.5
     },
     "CodeMonkey.describe_files": {
-      "provider": "antropic",
+      "provider": "anthropic",
       "model": "claude-3-5-sonnet-20240620",
       "temperature": 0.0
     },
