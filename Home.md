@@ -4,7 +4,7 @@
 - [Home](https://github.com/Pythagora-io/gpt-pilot/wiki)
 
 ## Integration Guides
-- [Using the Pythagora VS Code Extension Using Your Own API Key](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-the-Pythagora-VS-Code-extension-with-your-own-API-keyy)
+- [Using the Pythagora VS Code extension with your own API key](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-the-Pythagora-VS-Code-extension-with-your-own-API-keyy)
 - [Using GPT Pilot with Anthropic models](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-GPT-Pilot-with-Anthropic-models)
 - [Using GPT Pilot with frontend frameworks](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-GPT-Pilot-with-frontend-frameworks)
 - [Using GPT Pilot with Local LLMs](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-GPT%E2%80%90Pilot-with-Local-LLMs)
