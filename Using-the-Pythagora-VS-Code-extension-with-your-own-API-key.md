@@ -45,7 +45,7 @@ To setup the Pythagora VS Code extension using your own API key:
     },
 ```
 
-Note: Double-check the LLM's official documentation to ensure you have the correct model number. [Click here for the OpenAI documentation](https://platform.openai.com/docs/models). Go [ here for Anthropic's docs](https://docs.anthropic.com/claude/docs/models-overview#model-recommendations).
+Note: Double-check the LLM's official documentation to ensure you have the correct model number. [Click here for the OpenAI documentation](https://platform.openai.com/docs/models). And [ here for Anthropic's docs](https://docs.anthropic.com/claude/docs/models-overview#model-recommendations).
 
 The [Integrations Guides section](https://github.com/Pythagora-io/gpt-pilot/wiki#integration-guides) has additional config examples for local LLM's, etc.
 
