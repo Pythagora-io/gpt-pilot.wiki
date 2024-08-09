@@ -34,7 +34,7 @@ To setup the Pythagora VS Code extension using your own API key:
     "api_key": "sk-your-api-key",
 ```
 
-8 - Update the all of the agents in the `agent` section of the `config.json` file so the `provider` and `model` properties contain the correct LLM and model. An example using Anthropic:
+8 - Update the all of the agents in the `agent` section of the `config.json` file so the `provider` and `model` properties contain the correct LLM and model. An example of one agent using Anthropic (note: there may be more than one agent):
 
 ```json
 "agent": {
