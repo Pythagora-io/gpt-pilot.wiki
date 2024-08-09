@@ -18,7 +18,7 @@ To setup the Pythagora VS Code extension using your own API key:
 
   For OpenAI, the `llm` section of the `config.json` file should have:  
 
-```
+```json
 "llm": {
   "openai": {
     "base_url": "https://api.openai.com/v1/",
@@ -27,7 +27,7 @@ To setup the Pythagora VS Code extension using your own API key:
 
   For Anthropic:
 
-```
+```json
 "llm": {
   "anthropic": {
     "base_url": "https://api.anthropic.com/",
