@@ -47,10 +47,10 @@ To setup the Pythagora VS Code extension using your own API key:
 
 Note: Double-check the LLM's official documentation to ensure you have the correct model number. [Click here for the OpenAI documentation](https://platform.openai.com/docs/models). And [ here for Anthropic's docs](https://docs.anthropic.com/claude/docs/models-overview#model-recommendations). The wiki's [Integrations Guides section](https://github.com/Pythagora-io/gpt-pilot/wiki#integration-guides) has additional config examples for local LLM's, etc.
 
-9 - Inside of VS Code, go to the Pythagora extension's settings page by clicking on the gear icon. Make sure the `GPT Pilot path` is pointing to the directory containing the cloned repo:
-
-<img src="https://p72.f4.n0.cdn.zight.com/items/6qu1m2J5/9237efc9-c0eb-449d-b407-9857e2579924.jpg" width="400">
+9 - Inside of VS Code, go to the Pythagora extension's settings page by clicking on the gear icon. Make sure the `GPT Pilot path` is pointing to the directory containing the cloned repo.
 
 For example, if your parent directory is called `projects` and you clone the GPT Pilot repo inside of `projects`, the `projects` directory will contain a subdirectory called `gpt-pilot`. In the Pythagora extension's settings, the `GPT Pilot path` section will need to be changed to the `projects` directory.
+
+<img src="https://p72.f4.n0.cdn.zight.com/items/6qu1m2J5/9237efc9-c0eb-449d-b407-9857e2579924.jpg" width="400">
 
 10 - That's it! Pythagora's settings page should show that you're using your own API key (e.g. `You're using your own Anthropic key.`). If the settings page still says `You are out of credit`, you may need to restart VS Code for the changes to be reflected on the settings page. 
