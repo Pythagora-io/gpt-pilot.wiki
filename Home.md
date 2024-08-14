@@ -23,8 +23,11 @@ Our development team continuously tests and updates Pythagora Pro to ensure it l
 
 You can use your own API keys from your preferred LLM provider (e.g., OpenAI, Anthropic, etc.) when running GPT Pilot. If you run GPT Pilot within Pythagora using your own API keys, a Pythagora Pro subscription isn’t required; however, you may incur costs from your chosen LLM provider.
 
-## Integration Guides
+## Pythagora Integration Guides
 - [Using the Pythagora VS Code extension with your own API key](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-the-Pythagora-VS-Code-extension-with-your-own-API-key)
+- [Use Pythagora with an Existing Project](https://github.com/Pythagora-io/gpt-pilot/wiki/Use-Pythagora-with-an-Existing-Project)
+
+## GPT Pilot Integration Guides
 - [Using GPT Pilot with OpenAI](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-GPT-Pilot-with-OpenAI)
 - [Using GPT Pilot with Anthropic](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-GPT-Pilot-with-Anthropic-models)
 - [Using GPT Pilot with frontend frameworks](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-GPT-Pilot-with-frontend-frameworks)
@@ -33,12 +36,6 @@ You can use your own API keys from your preferred LLM provider (e.g., OpenAI, An
 ## Applications
 - [Apps created with GPT Pilot](https://github.com/Pythagora-io/gpt-pilot/wiki/Apps-created-with-GPT-Pilot)
 - [How to write a good initial project description](https://github.com/Pythagora-io/gpt-pilot/wiki/How-to-write-a-good-initial-project-description)
-
-## Extensions and Tools
-- [VSCode Extension help](https://github.com/Pythagora-io/gpt-pilot/wiki/VSCode-Extension-help)
-
-## Existing Projects
-- [Use Pythagora with an Existing Project](https://github.com/Pythagora-io/gpt-pilot/wiki/Use-Pythagora-with-an-Existing-Project)
 
 ## Help and Support
 - [Discord](https://discord.gg/HaqXugmxr9) - Join our Discord server to get help, file bug reports, and/or provide feedback.
