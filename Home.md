@@ -21,7 +21,7 @@ Our development team continuously tests and updates Pythagora Pro to ensure it l
 
 **GPT Pilot** is ideal for users who want to dive deeper into the technology behind Pythagora. By cloning the GPT Pilot repository, you can explore and run the code directly from the command line or through the Pythagora VS Code extension.
 
-You can also use your own API keys from your preferred LLM provider (e.g., OpenAI, Anthropic) when running GPT Pilot. If you run GPT Pilot within Pythagora using your own API keys, a Pythagora Pro subscription isn’t required; however, you may incur costs from your chosen LLM provider.
+You can use your own API keys from your preferred LLM provider (e.g., OpenAI, Anthropic) when running GPT Pilot. If you run GPT Pilot within Pythagora using your own API keys, a Pythagora Pro subscription isn’t required; however, you may incur costs from your chosen LLM provider.
 
 ## Integration Guides
 - [Using the Pythagora VS Code extension with your own API key](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-the-Pythagora-VS-Code-extension-with-your-own-API-key)
