@@ -57,6 +57,10 @@ GPT Pilot sends project files to the LLM. If you have large text files in your p
 }
 ```
 
+## What does the Send Database button in Pythagora do?
+
+When you press the `Send Database` button in Pythagora, it doesn't send a database you've created with your projects. Instead, this button sends a separate log database containing your Pythagora LLM requests to our development team. This allows us to efficiently troubleshoot and resolve any issues you might encounter while using the platform.
+
 ## This rocks! Can I buy you coffee?
 Thanks! The best way to help right now is to tell your friends about GPT Pilot, help spread the word about us, and be active in our Discord community!
 
