@@ -4,7 +4,7 @@ This wiki will guide you through the different options available for using Pytha
 
 ## Overview
 
-- **Pythagora**: A powerful VS Code extension built on top of GPT Pilot, designed to simplify app development.
+- **Pythagora**: A powerful [VS Code extension](https://marketplace.visualstudio.com/items?itemName=PythagoraTechnologies.gpt-pilot-vs-code) built on top of GPT Pilot, designed to simplify app development.
 - **GPT Pilot**: The open-source core technology that powers Pythagora, available for exploration and customization.
 
 ## Getting Started
