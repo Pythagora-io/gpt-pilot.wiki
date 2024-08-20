@@ -40,6 +40,6 @@ You can use your own API keys from your preferred LLM provider (e.g., OpenAI, An
 - [Example applications created with GPT Pilot](https://github.com/Pythagora-io/gpt-pilot/wiki/Apps-created-with-GPT-Pilot)
 
 ## Help and Support
-- [Discord](https://discord.gg/HaqXugmxr9) - Join our Discord server to get help, file bug reports, and/or provide feedback.
 - [Frequently Asked Questions](https://github.com/Pythagora-io/gpt-pilot/wiki/Frequently-Asked-Questions)
+- [Discord](https://discord.gg/HaqXugmxr9) - Join our Discord server to get help, file bug reports, and/or provide feedback.
 - [Command Execution](https://github.com/Pythagora-io/gpt-pilot/wiki/Command-Execution)
