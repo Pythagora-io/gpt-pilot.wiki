@@ -1,6 +1,6 @@
-## Using MongoDB with Pythagora/GPT Pilot
+## Using MongoDB with Pythagora
 
-Welcome to the MongoDB guide for Pythagora users! Pythagora, integrated with GPT Pilot, excels with the MERN stack, where MongoDB plays a crucial role as the database layer. This page will provide you with a basic understanding of your MongoDB options to help you get started quickly and efficiently.
+Welcome to the MongoDB guide for Pythagora users! Pythagora excels with the MERN stack, where MongoDB plays a crucial role as the database layer. This page will provide you with a basic understanding of your MongoDB options to help you get started quickly and efficiently.
 
 ### General Tips
 Choose between local and cloud-based MongoDB based on your specific needs:
