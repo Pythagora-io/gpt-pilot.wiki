@@ -30,4 +30,6 @@ _Note: This article is for using GPT Pilot locally via the terminal. For info on
     }
 ```
 
-5 - That's it!
+5 - After making changes to your `config.json` file, if you're using the VS Code extension, you will need to restart VS Code for the changes to be reflected in the settings page.
+
+6 - That's it! 
