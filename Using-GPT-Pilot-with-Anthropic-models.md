@@ -27,7 +27,7 @@ _Note: This article is for using GPT Pilot locally via the terminal. For info on
       "provider": "anthropic",
       "model": "claude-3-5-sonnet-20240620",
       "temperature": 0.5
-    },
+    }
 ```
 
 5 - That's it!
