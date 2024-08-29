@@ -53,4 +53,6 @@ For example, if your parent directory is called `projects` and you clone the GPT
 
 <img src="https://p72.f4.n0.cdn.zight.com/items/6qu1m2J5/9237efc9-c0eb-449d-b407-9857e2579924.jpg" width="400">
 
-10 - That's it! Pythagora's settings page should show that you're using your own API key (e.g. `You're using your own Anthropic key.`). If the settings page still says `You are out of credit`, you may need to restart VS Code for the changes to be reflected on the settings page. 
+10 - Restart VS Code for the changes to be reflected on the Pythagora settings page. 
+
+11 - That's it! Pythagora's settings page should show that you're using your own API key (e.g. `You're using your own Anthropic key.`).
