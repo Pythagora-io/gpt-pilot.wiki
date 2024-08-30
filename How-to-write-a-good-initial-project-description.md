@@ -31,4 +31,4 @@ Here are some considerations to help you flesh out your Pythagora application's 
   - Example CURL commands or other methods to access the API for testing or integration purposes.
 
 ## Examples
-This article contains some [initial project description examples](https://github.com/Pythagora-io/gpt-pilot/wiki/Initial-project-description-examples)
+Next, read this article to see some [initial project description examples](https://github.com/Pythagora-io/gpt-pilot/wiki/Initial-project-description-examples)
