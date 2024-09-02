@@ -1,5 +1,3 @@
-# How to Write a Good Initial Project Description
-
 Creating an app with Pythagora begins with a detailed project description that outlines the foundation for breaking development into manageable tasks. This initial step is crucial for providing a comprehensive overview that guides the LLM through the app creation process.
 
 A good project description significantly eases the development process, enabling Pythagora to efficiently build your app from start to finish. Conversely, a poorly written description can lead to a complete yet inefficiently developed application, complicating the creation of individual features and prolonging development time.
