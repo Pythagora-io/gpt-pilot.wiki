@@ -61,6 +61,10 @@ GPT Pilot sends project files to the LLM. If you have large text files in your p
 
 When you press the `Send Database` button in Pythagora, it doesn't send a database you've created with your projects. Instead, this button sends a separate log database containing your Pythagora LLM requests to our development team. This allows us to efficiently troubleshoot and resolve any issues you might encounter while using the platform.
 
+## Can I build a desktop app with Pythagora?
+
+Pythagora is pretty versatile and can handle building apps in any language. But for now, we're mostly doing our testing with Node.js, so we suggest sticking with using Pythagora for Node-based web apps. Our team’s still smoothing out the edges for web app development, but once we nail that, we’re planning to branch out to other platforms. Electron will likely be one of the first ones up.
+
 ## This rocks! Can I buy you coffee?
 Thanks! The best way to help right now is to tell your friends about GPT Pilot, help spread the word about us, and be active in our Discord community!
 
