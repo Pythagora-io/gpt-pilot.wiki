@@ -36,7 +36,7 @@ You can use your own API keys from your preferred LLM provider (e.g., OpenAI, An
 - [Using GPT Pilot with frontend frameworks](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-GPT-Pilot-with-frontend-frameworks)
 - [Using GPT Pilot with Local LLMs](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-GPT%E2%80%90Pilot-with-Local-LLMs)
 
-## Applications
+## Building Applications
 - [How to write a good initial project description](https://github.com/Pythagora-io/gpt-pilot/wiki/How-to-write-a-good-initial-project-description)
 - [Initial project description examples](https://github.com/Pythagora-io/gpt-pilot/wiki/Initial-project-description-examples)
 - [Example applications created with Pythagora/GPT Pilot](https://github.com/Pythagora-io/gpt-pilot/wiki/Apps-created-with-GPT-Pilot)
