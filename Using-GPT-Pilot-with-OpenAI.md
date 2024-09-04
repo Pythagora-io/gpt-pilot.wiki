@@ -26,4 +26,6 @@ _Note: This article is for using GPT Pilot locally via the terminal. For info on
     },
 ```
 
-5 - That's it!
+5 - Remove any commented out code from the `config.json` file.
+
+6 - That's it!
