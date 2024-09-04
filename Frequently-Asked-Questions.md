@@ -65,6 +65,10 @@ When you press the `Send Database` button in Pythagora, it doesn't send a databa
 
 Pythagora is pretty versatile and can handle building apps in any language. But for now, we're mostly doing our testing with Node.js, so we suggest sticking with using Pythagora for Node-based web apps. Our team’s still smoothing out the edges for web app development, but once we nail that, we’re planning to branch out to other platforms. Electron will likely be one of the first ones up.
 
+## With Pythagora Pro, do my credits expire?
+
+With Pythagora Pro, you’re prepaying for usage, so it doesn’t expire. Your balance only goes down as you use it, but if you don’t, your money stays put in your account.
+
 ## This rocks! Can I buy you coffee?
 Thanks! The best way to help right now is to tell your friends about GPT Pilot, help spread the word about us, and be active in our Discord community!
 
