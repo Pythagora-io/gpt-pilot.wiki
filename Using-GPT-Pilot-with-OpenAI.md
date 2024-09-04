@@ -28,4 +28,6 @@ _Note: This article is for using GPT Pilot locally via the terminal. For info on
 
 5 - Remove any commented out code from the `config.json` file.
 
-6 - That's it!
+6 - After making changes to your `config.json` file, if you're using the VS Code extension, you will need to restart VS Code for the changes to be reflected in the settings page.
+
+7 - That's it!
