@@ -11,7 +11,7 @@ Sign up for your Pythagora account using an email and password or via Google Aut
 <img src="https://p135.p2.n0.cdn.zight.com/items/6qu1BrWL/8bf5c165-17e3-495c-9a6c-6d8db597f0af.jpg" width="400">
 
 ### Step 2: Access Settings
-Access the Pythagora settings by clicking the gear icon or the `Setup GPT Pilot` button. Here you can manage your account settings and installation directory:
+Access Pythagora's settings by clicking the gear icon or the `Setup GPT Pilot` button. Here you can manage your account settings and installation directory:
 
 <img src="https://p135.p2.n0.cdn.zight.com/items/OAuvrQxq/45bfb795-2bef-4eef-9cdc-4bab6d10c85f.jpg" width="400">
 
