@@ -30,7 +30,7 @@ The `GPT Pilot path` section displays the directory where Pythagora is installed
 ### Step 4: Manage Your Subscription
 To get started with Pythagora Pro, click the `Subscribe to Pythagora` button. You'll receive an email with setup instructions. Once Pro is activated, restart VS Code and Pythagora should now display that you're on a Pro plan and how many remaining credits your account has.
 
-Alternatively, if you prefer using your own LLM provider, follow these instructions to [use Pythagora with your own API key](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-the-Pythagora-VS-Code-extension-with-your-own-API-key).
+Alternatively, if you prefer using your own API keys from a LLM provider, follow these instructions to [use Pythagora with your own API key](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-the-Pythagora-VS-Code-extension-with-your-own-API-key).
 
 ### Step 5: No Configuration Needed
 If you've signed up for Pythagora Pro, no further configuration or changes to the `config.json` file are needed. Pythagora Pro is pre-configured to use the most efficient LLMs from various providers, selecting the best model for each task.
