@@ -35,5 +35,5 @@ Alternatively, if you prefer using your own API keys from a LLM provider, follow
 ### Step 5: No Configuration Needed
 If you've signed up for Pythagora Pro, no further configuration or changes to the `config.json` file are needed. Pythagora Pro is already configured to use the most efficient LLMs from various providers, selecting the best model for each task.
 
-### Step 6: Start Coding!
-Begin your coding journey. If you encounter issues, have questions, or want to provide feedback, join our [Discord server](https://discord.gg/HaqXugmxr9).
+### Step 6: Start Building!
+Start working on your application! If you encounter issues, have questions, or want to provide feedback, join our [Discord server](https://discord.gg/HaqXugmxr9).
