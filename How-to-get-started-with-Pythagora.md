@@ -33,7 +33,7 @@ To get started with Pythagora Pro, click the `Subscribe to Pythagora` button. Yo
 Alternatively, if you prefer using your own API keys from a LLM provider, follow these instructions to [use Pythagora with your own API key](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-the-Pythagora-VS-Code-extension-with-your-own-API-key).
 
 ### Step 5: No Configuration Needed
-If you've signed up for Pythagora Pro, no further configuration or changes to the `config.json` file are needed. Pythagora Pro is pre-configured to use the most efficient LLMs from various providers, selecting the best model for each task.
+If you've signed up for Pythagora Pro, no further configuration or changes to the `config.json` file are needed. Pythagora Pro is already configured to use the most efficient LLMs from various providers, selecting the best model for each task.
 
 ### Step 6: Start Coding!
 Begin your coding journey. If you encounter issues, have questions, or want to provide feedback, join our [Discord server](https://discord.gg/HaqXugmxr9).
