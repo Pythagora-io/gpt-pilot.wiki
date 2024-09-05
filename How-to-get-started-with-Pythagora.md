@@ -7,7 +7,7 @@ Install the Pythagora VS Code extension from the [VS Code marketplace](https://m
 
 After installing the extension, click on the Pythagora icon on the left-hand extensions sidebar in VS Code:
 
-<img src="https://p135.p2.n0.cdn.zight.com/items/GGueNK0b/bbde1e54-0147-43a8-96b6-b652828ce9b3.jpg" width="400">
+<img src="https://p135.p2.n0.cdn.zight.com/items/GGueNK0b/bbde1e54-0147-43a8-96b6-b652828ce9b3.jpg" width="500">
 
 ### Step 1: Create Your Account
 Sign up for your Pythagora account using an email and password or via Google Authentication: 
