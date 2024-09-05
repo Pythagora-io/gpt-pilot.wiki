@@ -26,7 +26,7 @@ You can use your own API keys from your preferred LLM provider (e.g., OpenAI, An
 ## Pythagora Integration Guides
 - [Install Pythagora VS Code extension here](https://marketplace.visualstudio.com/items?itemName=PythagoraTechnologies.gpt-pilot-vs-code) via the VS Code marketplace
 - [Using the Pythagora VS Code extension with your own API key](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-the-Pythagora-VS-Code-extension-with-your-own-API-key)
-- [Use Pythagora with an Existing Project](https://github.com/Pythagora-io/gpt-pilot/wiki/Use-Pythagora-with-an-Existing-Project)
+- [Use Pythagora with an existing project](https://github.com/Pythagora-io/gpt-pilot/wiki/Use-Pythagora-with-an-Existing-Project)
 - [Using MongoDB with Pythagora](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-MongoDB-with-Pythagora)
 
 ## GPT Pilot Integration Guides
@@ -34,7 +34,7 @@ You can use your own API keys from your preferred LLM provider (e.g., OpenAI, An
 - [Using GPT Pilot with OpenAI](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-GPT-Pilot-with-OpenAI)
 - [Using GPT Pilot with Anthropic](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-GPT-Pilot-with-Anthropic-models)
 - [Using GPT Pilot with frontend frameworks](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-GPT-Pilot-with-frontend-frameworks)
-- [Using GPT Pilot with Local LLMs](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-GPT%E2%80%90Pilot-with-Local-LLMs)
+- [Using GPT Pilot with local LLMs](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-GPT%E2%80%90Pilot-with-Local-LLMs)
 
 ## Building Applications
 - [How to write a good initial project description](https://github.com/Pythagora-io/gpt-pilot/wiki/How-to-write-a-good-initial-project-description)
