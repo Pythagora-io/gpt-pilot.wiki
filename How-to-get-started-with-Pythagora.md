@@ -1,5 +1,7 @@
 As highlighted on the [wiki's homepage](https://github.com/Pythagora-io/gpt-pilot/wiki), Pythagora Pro is the recommended choice for most users. It's the quickest way to begin building your application, optimized to use the best LLM models available.
 
+If you're a visual learner, [this tutorial is also available in video form](https://www.youtube.com/watch?v=eQ9VvFwL_a4).
+
 ## Getting Started
 
 ### Step 0: Install Pythagora
