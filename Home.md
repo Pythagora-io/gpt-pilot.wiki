@@ -1,6 +1,6 @@
 # Welcome to the Pythagora/GPT Pilot Wiki!
 
-This wiki will guide you through the different options available for using Pythagora and GPT Pilot, depending on your needs:
+This wiki will guide you through how to use Pythagora and GPT Pilot. In addition to the help guides below, we also have a [getting started with Pythagora playlist on YouTube](https://www.youtube.com/watch?v=dUtj1rkwMA8&list=PLbi3WiEeXr2wVm2459M35U3QPQcj74hVW).
 
 ## Overview
 
