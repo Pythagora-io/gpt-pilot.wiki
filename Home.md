@@ -2,6 +2,8 @@
 
 This wiki will guide you through how to use Pythagora and GPT Pilot. In addition to the articles below, we also have a [playlist on YouTube on how to use Pythagora like a pro](https://www.youtube.com/playlist?list=PLbi3WiEeXr2wdppQ575zSLbcORou-Lxd1) and more videos on our [YouTube channel](https://www.youtube.com/@pythagoraa).
 
+We also just launched Pythagora v1. For more info, please read [How to upgrade from Pythagora beta to Pythagora v1](https://github.com/Pythagora-io/gpt-pilot/wiki/How-to-upgrade-from-Pythagora-beta-to-Pythagora-v1)
+
 ## Overview
 
 - **Pythagora**: A powerful [VS Code extension](https://marketplace.visualstudio.com/items?itemName=PythagoraTechnologies.gpt-pilot-vs-code) built on top of GPT Pilot, designed to simplify app development.
