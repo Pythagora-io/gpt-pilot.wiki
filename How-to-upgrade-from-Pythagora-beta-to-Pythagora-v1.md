@@ -26,6 +26,6 @@ If you’ve been using the Pythagora beta version, there are some additional ste
 
 * There's more helpful videos on [how to use Pythagora like a pro](https://www.youtube.com/playlist?list=PLbi3WiEeXr2wdppQ575zSLbcORou-Lxd1) on our YouTube channel.
 
-* There's more helpful [articles in this wiki](https://github.com/Pythagora-io/gpt-pilot/wiki)
+* There's more helpful [articles in our wiki](https://github.com/Pythagora-io/gpt-pilot/wiki)
 
 * Join our [Discord for feedback, help, and more](https://discord.com/invite/HaqXugmxr9)
