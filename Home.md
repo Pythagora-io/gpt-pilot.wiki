@@ -17,7 +17,9 @@ If you're eager to start building right away, we recommend using **Pythagora Pro
 
 **Pythagora Pro** is the prepaid version of Pythagora, optimized for builders and makers. It’s designed to be user-friendly and highly effective, removing the need for manual configuration.
 
-Our development team continuously tests and updates Pythagora Pro to ensure it leverages the most efficient LLM models available. For the best performance, we suggest subscribing to Pythagora Pro and using it as-is, without modifying or changing any of the configurations.
+Our development team continuously tests and updates Pythagora Pro to ensure it leverages the best and most efficient LLM models available. For the best performance, we suggest subscribing to Pythagora Pro and using it as-is, without modifying or changing any of the configurations.
+
+With Pro, you will also have access to Pythagora Chat in the sidebar which allows you to ask questions about your application, as the chat understands the context of your application.
 
 ### GPT Pilot
 
