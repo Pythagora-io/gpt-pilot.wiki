@@ -1,13 +1,13 @@
-Welcome to the Pythagora App Lab! This page showcases apps built entirely with Pythagora; no human written code involved.
+Welcome to the Pythagora App Lab! 
 
-View our [YouTube playlist Pythagora App Lab](https://www.youtube.com/playlist?list=PLbi3WiEeXr2zPfh2W734HMG3gX5lBgqj7) to see an overview of the apps created.
-
+This page showcases apps built entirely with Pythagora; no human written code involved. View our [YouTube playlist Pythagora App Lab](https://www.youtube.com/playlist?list=PLbi3WiEeXr2zPfh2W734HMG3gX5lBgqj7) to see an overview of the apps created. Feel free to fork the projects below and customize them to your liking.
 
 # App Lab
 
-## Pythagora App Lab #1: Build Your Own AI-Powered Chatbot Without Code
+## #1 - AI-Powered Chatbot
 
-* [Video](https://www.youtube.com/watch?v=_VontX6ACuA)
+* video: [Pythagora App Lab #1: Build Your Own AI-Powered Chatbot Without Code](https://www.youtube.com/watch?v=_VontX6ACuA)
+* repo: [Pythagora Chatbots](https://github.com/Pythagora-io/custom-chat-bot)
 
 # Other Apps
 
