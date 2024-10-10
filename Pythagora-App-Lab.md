@@ -1,5 +1,16 @@
 Welcome to the Pythagora App Lab! This page showcases apps built entirely with Pythagora; no human written code involved.
 
+View our [YouTube playlist Pythagora App Lab](https://www.youtube.com/playlist?list=PLbi3WiEeXr2zPfh2W734HMG3gX5lBgqj7) to see an overview of the apps created.
+
+
+# App Lab
+
+## Pythagora App Lab #1: Build Your Own AI-Powered Chatbot Without Code
+
+* [Video](https://www.youtube.com/watch?v=_VontX6ACuA)
+
+# Other Apps
+
 ## EchoSphere ([DEMO](https://echo-sphere.examples.pythagora.ai/auth/register))
 
 EchoSphere is basically a Reddit clone and has ~5000 LOC. We created a [poll on Reddit](https://www.reddit.com/r/webdev/comments/1b1g4n4/what_kind_of_a_web_app_would_you_consider/) to see what kind of an app people would want to see that would demonstrate capabilities of AI coding agents. The results were very consistent and it did lead us to focus more on expanding GPT Pilot to create apps with more features rather than smaller apps with more complexity. Currently, this is an app with most features that we built internally.
