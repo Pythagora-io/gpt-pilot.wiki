@@ -1,3 +1,5 @@
+Welcome to the Pythagora App Lab! This page showcases apps built entirely with Pythagora; no human written code involved.
+
 ## EchoSphere ([DEMO](https://echo-sphere.examples.pythagora.ai/auth/register))
 
 EchoSphere is basically a Reddit clone and has ~5000 LOC. We created a [poll on Reddit](https://www.reddit.com/r/webdev/comments/1b1g4n4/what_kind_of_a_web_app_would_you_consider/) to see what kind of an app people would want to see that would demonstrate capabilities of AI coding agents. The results were very consistent and it did lead us to focus more on expanding GPT Pilot to create apps with more features rather than smaller apps with more complexity. Currently, this is an app with most features that we built internally.
