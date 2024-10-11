@@ -4,7 +4,7 @@ This page showcases apps built entirely with Pythagora; no human written code in
 
 # App Lab
 
-## #1 - AI-Powered Chatbot
+## #1: AI-Powered Chatbot
 
 * video: [Pythagora App Lab #1: Build Your Own AI-Powered Chatbot Without Code](https://www.youtube.com/watch?v=_VontX6ACuA)
 * repo: [Pythagora Chatbots](https://github.com/Pythagora-io/custom-chat-bot)
