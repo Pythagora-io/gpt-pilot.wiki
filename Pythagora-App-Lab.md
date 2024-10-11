@@ -9,6 +9,12 @@ This page showcases apps built entirely with Pythagora; no human written code in
 * video: [Pythagora App Lab #1: Build Your Own AI-Powered Chatbot Without Code](https://www.youtube.com/watch?v=_VontX6ACuA)
 * repo: [Pythagora Chatbots](https://github.com/Pythagora-io/custom-chat-bot)
 
+Initial Project Description:
+
+```
+I want to build an app that allows users to design and build LLM-based support chatbots - with different personalities, cultures, etc. - to be added on the websites. Each user will have an API key dedicated to it and the chatbots can be injected into the websites using a script tag.
+```
+
 # Other Apps
 
 ## EchoSphere ([DEMO](https://echo-sphere.examples.pythagora.ai/auth/register))
