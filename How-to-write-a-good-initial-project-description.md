@@ -15,18 +15,9 @@ A good project description significantly eases the development process, enabling
 ## Other Things to Consider
 Here are some considerations to help you flesh out your Pythagora application's initial project description:
 
-- **Hosting** - Decide whether your application will be self-hosted and run locally, or if it will be deployed to a public cloud service such as Render, Fly.io, AWS, etc.
-
 - **Database** - Specify whether the database will be local (e.g., MongoDB running on your own server) or hosted (e.g., using MongoDB Atlas in the cloud). Outline any specific database schemas or initial data setups needed at the project's outset.
 
 - **Authentication** - Will your application require user authentication? Specify whether it should support a single user (as in a personal app) or multiple users (as in a service or community app).
-
-- **Documentation** - Consider having Pythagora include detailed documentation in the project's README file. Suggested contents for the README include:
-  - A clear description of the technologies used.
-  - Instructions on how to run the application locally.
-  - A comprehensive list of the app’s features.
-  - Descriptions of any API endpoints created, including parameters and expected responses.
-  - Example CURL commands or other methods to access the API for testing or integration purposes.
 
 ## Examples
 Next, read this article to see some [initial project description examples](https://github.com/Pythagora-io/gpt-pilot/wiki/Initial-project-description-examples)
