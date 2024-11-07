@@ -2,6 +2,46 @@ First, you may want to read the article on [how to write a good initial project 
 
 # Examples of good project descriptions:
 
+## Personal budget app with reporting
+
+[Watch the demo here](https://www.youtube.com/watch?v=2f64gvm0ck0)
+
+[Fork the repo here](https://github.com/westonludeke/budget_app)
+
+```
+# Budget App
+
+Budget App is a personal budget tracker tool, designed to track and monitor credit card transactions over time. The user will upload a list of transactions in CSV format to the website. Afterwards, the user will be able to categorize the transactions once uploaded and track expenses over time.
+
+## Core Features
+
+* The top of the website should contain a navbar with links for `Home`, `Reports`, `Upload`, as well the ability to logging in/logging out of the site.
+* The website will have an `Upload` link on the top navbar for the user to click to upload a CSV file containing a list of transactions. 
+* Any CSV file uploaded will contain the following headers: `Post Date`, `Transaction Date`, `Reference Number`, `Merchant Data`, and `Dollar Amount`.
+* The website's homepage should display a list of the transactions after uploaded.
+* For each transaction, there should be additional categories added that the user will manually edit:
+  * `Close Date` which will be a form field where the user will be able to add the Month and Year (in the format MM/YYYY) of the close date for each transaction.
+  * `Category` which will be a separate form field where the user will add in each transaction's category in order to track the transactions. For example: `Groceries`, `Gasoline`, `Eating Out`, etc.
+* After the transactions are uploaded to the website, the user will then be able to manually be able to modify each individual transaction's `Close Date` and `Category` selection.
+* Transactions should be grouped on the homepage by the `Close Date` category. For example, all transactions with the close date of `10/2024` should be grouped under a header for `10/2024`.
+* In the header, under each `Close Date` add a subheader for `Number of Transactions` tracking how many transactions exist for that Close Date.
+* Also, add a subheader under each Close Date for `Total` to track the dollar amount for all transactions for that Close Date, which will be a sum of all transactions containing that `Close Date`.
+* As new transactions are uploaded to the website, they should be added to the database in addition to the existing transactions. i.e. they will not replace existing transactions.
+* Each transaction should contain an `Edit` button to edit the individual transaction and a `Delete` button to delete the transaction and remove it from the database.
+
+## Reporting
+
+* When the user loads the `Reports` page, a page displaying the reports should load.
+* The Reports page will contain a breakdown of expenses by category, grouped by each month
+* For example, one report will be for all transactions with the `Close Date` category of `10/2024`.
+* The report will display totals across each category for that close date.
+* For example, if there are 5 transactions for `10/2024` with the `Category` of `gasoline`, the app should get the total amount for all 5 of those transactions and display them on the report.
+* An example report may display:
+  * Groceries: $250
+  * Gas: $85
+  * Eating Out: $215
+```
+
 ## SQLite db analysis tool
 > I want to create an app that will enable the user to view and analyze the data stored in an SQLite database. On the frontend, the user should first either select the previously uploaded database from the dropdown or upload a new SQLite database by selecting the file from the disk that they want to load. If they choose a new database file from the disk, they should be able to name this database, and the database file should be sent to the backend and stored for later so that the user doesn’t have to upload the database every time they want to analyze it. Once the database is uploaded, the user should be able to interact with it. Specifically, the user should be able to see all apps from the database. Once they choose an app, they should see all development tasks of that app and be able to select one. Once they select a development task, they should see all development steps within the selected development task. Finally, once they select the development step, they should see all the step data from the database.
 > 
