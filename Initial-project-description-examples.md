@@ -1,4 +1,4 @@
-First, you may want to read the article on [how to write a good initial project description](https://github.com/Pythagora-io/gpt-pilot/wiki/How-to-write-a-good-initial-project-description).
+You may first want to read the article on [how to write a good initial project description](https://github.com/Pythagora-io/gpt-pilot/wiki/How-to-write-a-good-initial-project-description).
 
 # Examples of good project descriptions:
 
