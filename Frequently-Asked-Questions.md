@@ -24,7 +24,11 @@ If you’re using your own API key(s), the cost will depend on the LLM provider 
 
 ## Which version of Python do I need?
 
-You will need a Python version between 3.9 and 3.12. You can see your current version by running the command `python3 --version` in your command line interface. 
+You will need a Python version between 3.9 and 3.12. You can see your current version by running this command in your command line interface tool: 
+
+```
+python3 --version
+```
 
 ## Which LLMs and models can I use?
 
