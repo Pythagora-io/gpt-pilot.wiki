@@ -11,3 +11,11 @@
 If you have any questions, feedback, or bug reports you can contact us via our [Discord](https://discord.gg/HaqXugmxr9) server, email us at: support@pythagora.ai, or fill out the [Contact Us](https://www.pythagora.ai/contact) form.
 
 If you're using the open-source GPT Pilot repo, you can also open a ticket in the [Issues tab of the repo](https://github.com/Pythagora-io/gpt-pilot/issues).
+
+## Social Media
+
+You can also follow us across the web:
+
+* [Twitter/X](https://x.com/PythagoraAI)
+* [YouTube](https://www.youtube.com/@pythagoraa)
+
