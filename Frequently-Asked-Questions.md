@@ -8,7 +8,7 @@ Pythagora is our [VS Code extension](https://marketplace.visualstudio.com/items?
 
 ## What is Pythagora v1 and how does it differ than the beta VS Code extension?
 
-Version 1 (v1) of the Pythagora VS Code extension was released in October 2024 we're rolling out access over the coming weeks. v1 is a completely new VS Code extension and the old, beta version of the VS Code extension has been deprecated.
+Version 1 (v1) of the Pythagora VS Code extension was released in October of 2024 and we're rolling out access over the coming weeks. v1 is a completely new VS Code extension and the old, beta version of the VS Code extension has been deprecated.
 
 ## How do I get access to Pythagora v1?
 
