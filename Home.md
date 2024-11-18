@@ -50,5 +50,5 @@ You can use your own API keys from your preferred LLM provider (e.g., OpenAI, An
 
 ## Help and Support
 - [Frequently Asked Questions](https://github.com/Pythagora-io/gpt-pilot/wiki/Frequently-Asked-Questions)
-- [Discord](https://discord.gg/HaqXugmxr9) - Join our Discord server to get help, file bug reports, and/or provide feedback.
+- [Contact Us](https://github.com/Pythagora-io/gpt-pilot/wiki/Contact-Us)
 - [Command Execution](https://github.com/Pythagora-io/gpt-pilot/wiki/Command-Execution)
