@@ -1,5 +1,3 @@
-# Contact Us
-
 ## Resources
 
 * The [Pythagora wiki](https://github.com/Pythagora-io/gpt-pilot/wiki) has several helpful articles and an FAQ.
