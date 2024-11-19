@@ -1,6 +1,6 @@
 ## Resources
 
-* The [Pythagora wiki](https://github.com/Pythagora-io/gpt-pilot/wiki) has several helpful articles and an FAQ.
+* The [Pythagora wiki](https://github.com/Pythagora-io/gpt-pilot/wiki) has several helpful articles and an [FAQ](https://github.com/Pythagora-io/gpt-pilot/wiki/Frequently-Asked-Questions).
 * Our YouTube playlist [How to Use Pythagora Like a Pro](https://www.youtube.com/playlist?list=PLbi3WiEeXr2wdppQ575zSLbcORou-Lxd1) gives an overview of how to use Pythagora.
 * There's also more videos on our [YouTube channel](https://www.youtube.com/@pythagoraa).
 
