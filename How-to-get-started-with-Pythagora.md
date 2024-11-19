@@ -5,7 +5,7 @@ If you're a visual learner, [this tutorial is also available in video form](http
 ## Getting Started
 
 ### Step 0: Install Pythagora
-Install the Pythagora VS Code extension from the [VS Code marketplace](https://marketplace.visualstudio.com/items?itemName=PythagoraTechnologies.gpt-pilot-vs-code). If you need help during installation, this [quick YouTube video](https://www.youtube.com/watch?v=30gThyt8T4Y) will guide you through the process.
+Install the Pythagora VS Code extension from the [VS Code marketplace](https://marketplace.visualstudio.com/items?itemName=PythagoraTechnologies.pythagora-vs-code). If you need help during installation, this [quick YouTube video](https://www.youtube.com/watch?v=30gThyt8T4Y) will guide you through the process.
 
 After installing the extension, click on the Pythagora icon on the left-hand extensions sidebar in VS Code:
 
