@@ -1,13 +1,17 @@
-If you need to change the directory where Pythagora is installed, simply follow these steps:
+If you need to change the directory where Pythagora is installed, follow the steps below to seamlessly move your Pythagora setup to a new location without losing your current configurations and projects:
 
-1. Go to Pythagora's settings page and find the `GPT Pilot path` section. Click `Change` and select the new directory you wish to use:
+1. Create a new empty, directory on your computer.
 
-<img src="https://p135.p2.n0.cdn.zight.com/items/6qu1BrEN/3c4e1d89-9e4d-4c2c-964d-270ccc3af680.jpg" width="400">
+2. Go to [Pythagora's settings page](https://share.zight.com/QwuJmgx1) and find the `GPT Pilot path` section. Click `Change` and select the new directory created in step #1: 
 
-2. This action will trigger the installation of Pythagora in the new directory.
+<img src="https://p135.p2.n0.cdn.zight.com/items/ApuoKLjx/0f4bdf98-4b9f-4db4-b919-f9c624a3a397.jpg" width="400">
 
-3. To ensure continuity of your existing projects, manually copy the `pythagora.db` file from your old installation directory to the new one. Overwrite the existing `pythagora.db` file in the new directory with this file.
+3. This action will trigger the installation of the Pythagora core files to the new directory.
 
-4. A new `config.json` file will be created in the new directory with the default settings.
+4. After finishing the installation, the directory you selected in step #2 will contain a new directory called `pythagora-core` with all of the Pythagora core files.
 
-Follow these steps to seamlessly move your Pythagora setup to a new location without losing your current configurations and projects.
+5. To ensure continuity of your existing projects, inside the old `pythagora-core` directory where you previously had Pythagora core installed, manually copy the `pythagora.db` file. Paste the old `pythagora.db` file inside the new `pythagora-core` directory, replacing the existing `pythagora.db` file in the new `pythagora-core` directory.
+
+6. A new `config.json` file will be created in the new `pythagora-core` directory with the default settings.
+
+Note: The steps in this article refer to the Pythagora core files, which is separate from the location where VS Code installs the underlying extension files. These files are usually in a directory called `.vscode`, inside an `extensions` directory. We don't recommend modifying this directory's location or the files inside this directory. 
