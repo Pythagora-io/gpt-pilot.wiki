@@ -7,7 +7,7 @@ This page showcases apps built entirely with Pythagora; no human written code in
 ## #3: Personal budget app
 
 * video: [Budget smart: Track your expenses with Pythagora](https://www.youtube.com/watch?v=2f64gvm0ck0)
-* repo: (Budget app)[https://github.com/westonludeke/budget_app]
+* repo: [Budget app](https://github.com/westonludeke/budget_app)
 
 Initial Project Description:
 
