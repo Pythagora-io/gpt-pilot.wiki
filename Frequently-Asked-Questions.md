@@ -60,9 +60,6 @@ rm -rf pilot-env venv
 ## I get the following error in the VSCode extension: "No module named dotenv"
 The Python virtual environment, which should have been automatically set up by VSCode installation, wasn't complete. You can do the same workaround as in the previous answer.
 
-## Can I use this for an existing project?
-Yes, we have experimental support for smaller, existing projects. [More info available in this article](https://github.com/Pythagora-io/gpt-pilot/wiki/Use-Pythagora-with-an-Existing-Project).
-
 ## Pythagora/GPT Pilot is very slow and eats tokens like there's no tomorrow, why?
 Pythagora/GPT Pilot currently gets slower the more files you have in your project.
 
