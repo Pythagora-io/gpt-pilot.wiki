@@ -1,6 +1,6 @@
 These are some of the most frequently asked questions about Pythagora. There's additional articles in [our wiki](https://github.com/Pythagora-io/gpt-pilot/wiki). If you're new to Pythagora, check out the YouTube playlist [How to use Pythagora Like a Pro](https://www.youtube.com/watch?v=HIIHx0kErPc&list=PLbi3WiEeXr2wdppQ575zSLbcORou-Lxd1). There's additional help videos on our [YouTube channel](https://www.youtube.com/@pythagoraa).
 
-If you don't find an answer below, [try asking in our Discord community](https://discord.gg/HaqXugmxr9) or you can [contact us here](https://github.com/Pythagora-io/gpt-pilot/wiki/Contact-Us).
+If you don't find an answer below, [try asking in our Discord community](https://discord.gg/TenBTkZR) or you can [contact us here](https://github.com/Pythagora-io/gpt-pilot/wiki/Contact-Us).
 
 ## What is the difference between Pythagora and GPT Pilot?
 
