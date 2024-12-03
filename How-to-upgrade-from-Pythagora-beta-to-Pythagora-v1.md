@@ -30,4 +30,4 @@ If you’ve been using the Pythagora beta version, there are some additional ste
 
 * There's more helpful [articles in our wiki](https://github.com/Pythagora-io/gpt-pilot/wiki)
 
-* Join our [Discord for feedback, help, and more](https://discord.com/invite/HaqXugmxr9)
+* Join our [Discord for feedback, help, and more](https://discord.gg/TenBTkZR)
