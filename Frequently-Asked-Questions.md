@@ -82,7 +82,11 @@ Pythagora/GPT Pilot sends project files to the LLM. If you have large text files
 
 ## Which language(s) does Pythagora support?
 
-We're focusing on the Node/Mongo/Express stack for now, as our team is doing all of our internal testing with this stack. Our team is still smoothing out the edges for web app development, but once we nail that, we’re planning to branch out to other languages.
+* Backend: Pythagora currently supports the Node/Mongo/Express stack.
+
+* Frontend: Pythagora uses Vite + React, with TypeScript, Shadcn, and Tailwind CSS.
+
+Our dev team rigorously tests using this stack, focusing on web app development. Once we’ve refined the experience with these technologies, we plan to expand support to other languages and frameworks.
 
 ## With Pythagora Pro, do my credits expire?
 
