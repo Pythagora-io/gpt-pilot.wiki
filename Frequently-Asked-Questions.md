@@ -111,7 +111,7 @@ Our dev team rigorously tests using this stack, focusing on web app development.
 
 ## With Pythagora Pro, do my credits expire?
 
-With Pythagora Pro, you’re prepaying for usage, so it doesn’t expire. Your balance only goes down as you use it, but if you don’t, your money stays put in your account.
+With Pythagora Pro, you’re prepaying for usage so your credits don't expire. Your balance only goes down as you use it, but if you don’t, your money stays put in your account.
 
 ## This rocks! Can I buy you coffee?
 Thanks! The best way to help right now is to tell your friends about Pythagora, star the [GPT Pilot repo](https://github.com/Pythagora-io/gpt-pilot), help spread the word about us, and be active in our Discord community!
