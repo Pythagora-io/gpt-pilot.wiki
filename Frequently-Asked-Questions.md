@@ -2,6 +2,27 @@ These are some of the most frequently asked questions about Pythagora. There's a
 
 If you don't find an answer below, [try asking in our Discord community](https://discord.gg/TenBTkZR) or you can [contact us here](https://github.com/Pythagora-io/gpt-pilot/wiki/Contact-Us).
 
+# Table of Contents:
+
+* [What is the difference between Pythagora and GPT Pilot?](https://github.com/Pythagora-io/gpt-pilot/wiki/Frequently-Asked-Questions/_edit#what-is-the-difference-between-pythagora-and-gpt-pilot)
+* [What is Pythagora v1 and how does it differ than the beta VS Code extension?](https://github.com/Pythagora-io/gpt-pilot/wiki/Frequently-Asked-Questions/_edit#what-is-pythagora-v1-and-how-does-it-differ-than-the-beta-vs-code-extension)
+* [How do I get access to Pythagora v1?](https://github.com/Pythagora-io/gpt-pilot/wiki/Frequently-Asked-Questions/_edit#how-do-i-get-access-to-pythagora-v1)
+* [What is Pythagora Pro?](https://github.com/Pythagora-io/gpt-pilot/wiki/Frequently-Asked-Questions/_edit#what-is-pythagora-pro)
+* [What is the pricing if I use my own API key?](https://github.com/Pythagora-io/gpt-pilot/wiki/Frequently-Asked-Questions/_edit#what-is-the-pricing-if-i-use-my-own-api-key)
+* [Which version of Python do I need?](https://github.com/Pythagora-io/gpt-pilot/wiki/Frequently-Asked-Questions/_edit#which-version-of-python-do-i-need)
+* [Which LLMs and models can I use?](https://github.com/Pythagora-io/gpt-pilot/wiki/Frequently-Asked-Questions/_edit#which-llms-and-models-can-i-use)
+* [The Pythagora VSCode extension asks me to log in? What am I logging into? Do I need to use my OpenAI email and password?](https://github.com/Pythagora-io/gpt-pilot/wiki/Frequently-Asked-Questions/_edit#the-pythagora-vscode-extension-asks-me-to-log-in-what-am-i-logging-into-do-i-need-to-use-my-openai-email-and-password)
+* [I entered my API key but I get "you don't have access to gpt-4" or "openai model not found" error](https://github.com/Pythagora-io/gpt-pilot/wiki/Frequently-Asked-Questions/_edit#i-entered-my-api-key-but-i-get-you-dont-have-access-to-gpt-4-or-openai-model-not-found-error)
+* [I start Pythagora/GPT Pilot and get an error like `TypeError: 'type' object is not subscriptable`](https://github.com/Pythagora-io/gpt-pilot/wiki/Frequently-Asked-Questions/_edit#i-start-pythagoragpt-pilot-and-get-an-error-like-typeerror-type-object-is-not-subscriptable)
+* [I get the following error in the VSCode extension: "No module named dotenv"](https://github.com/Pythagora-io/gpt-pilot/wiki/Frequently-Asked-Questions/_edit#i-get-the-following-error-in-the-vscode-extension-no-module-named-dotenv)
+* [Pythagora/GPT Pilot is very slow and eats tokens like there's no tomorrow, why?](https://github.com/Pythagora-io/gpt-pilot/wiki/Frequently-Asked-Questions/_edit#pythagoragpt-pilot-is-very-slow-and-eats-tokens-like-theres-no-tomorrow-why)
+* [I got `TokenLimitError`, how to work around it?](https://github.com/Pythagora-io/gpt-pilot/wiki/Frequently-Asked-Questions/_edit#i-got-tokenlimiterror-how-to-work-around-it)
+* [Which language(s) does Pythagora support?](https://github.com/Pythagora-io/gpt-pilot/wiki/Frequently-Asked-Questions/_edit#which-languages-does-pythagora-support)
+* [With Pythagora Pro, do my credits expire?](https://github.com/Pythagora-io/gpt-pilot/wiki/Frequently-Asked-Questions/_edit#with-pythagora-pro-do-my-credits-expire)
+* [This rocks! Can I buy you coffee?](https://github.com/Pythagora-io/gpt-pilot/wiki/Frequently-Asked-Questions/_edit#this-rocks-can-i-buy-you-coffee)
+
+# FAQ:
+
 ## What is the difference between Pythagora and GPT Pilot?
 
 Pythagora is our [VS Code extension](https://marketplace.visualstudio.com/items?itemName=PythagoraTechnologies.pythagora-vs-code) as well as the name of [our company](https://www.pythagora.ai). GPT Pilot is our [open-source codebase](https://github.com/Pythagora-io/gpt-pilot) Pythagora is built on top of.
