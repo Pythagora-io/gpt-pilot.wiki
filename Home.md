@@ -28,7 +28,7 @@ With Pro, you will also have access to Pythagora Chat in the sidebar which allow
 You can use your own API keys from your preferred LLM provider (e.g., OpenAI, Anthropic, etc.) when running GPT Pilot. If you run GPT Pilot within Pythagora using your own API keys, a Pythagora Pro subscription isn’t required; however, you may incur costs from your chosen LLM provider.
 
 ## Pythagora Guides
-- [Install Pythagora VS Code extension here](https://marketplace.visualstudio.com/items?itemName=PythagoraTechnologies.gpt-pilot-vs-code) via the VS Code marketplace
+- [Install Pythagora VS Code extension here](https://marketplace.visualstudio.com/items?itemName=PythagoraTechnologies.pythagora-vs-code) via the VS Code marketplace
 - [How to upgrade from Pythagora beta to Pythagora v1](https://github.com/Pythagora-io/gpt-pilot/wiki/How-to-upgrade-from-Pythagora-beta-to-Pythagora-v1)
 - [How to get started with Pythagora](https://github.com/Pythagora-io/gpt-pilot/wiki/How-to-get-started-with-Pythagora)
 - [Using the Pythagora VS Code extension with your own API key](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-the-Pythagora-VS-Code-extension-with-your-own-API-key)
