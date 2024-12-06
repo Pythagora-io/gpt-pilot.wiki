@@ -45,11 +45,13 @@ If you’re using your own API key(s), the cost will depend on the LLM provider 
 
 ## Which version of Python do I need?
 
-You will need a Python version between 3.9 and 3.12. You can see your current version by running this command in your command line interface tool: 
+You will need a Python version between 3.9 and 3.13. You can see your current version by running this command in your command line interface tool: 
 
 ```
 python3 --version
 ```
+
+Note: In order to use Python 3.13 with Pythagora, your extension must be version `Pythagora v1.1.1 / GPT Pilot v1.1.3` or higher. You can see your version number on the Pythagora Settings page.
 
 ## Which LLMs and models can I use?
 
