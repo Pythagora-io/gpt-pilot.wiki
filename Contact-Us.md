@@ -16,4 +16,4 @@ You can also follow us across the web:
 
 * [Twitter/X](https://x.com/PythagoraAI)
 * [YouTube](https://www.youtube.com/@pythagoraa)
-
+* [LinkedIn](https://www.linkedin.com/company/pythagora-gpt-pilot)
