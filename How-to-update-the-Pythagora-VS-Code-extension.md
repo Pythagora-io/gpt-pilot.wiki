@@ -16,11 +16,26 @@ This new `pythagora-core` directory is where the latest version of Pythagora is 
 
 Any projects you were previously working on before updating are automatically added to the new `pythagora-core` directory, under the `workspace` subdirectory.
 
-## If Your Apps Failed to Migrate
+## Migrating Old Projects 
 
-After updating Pythagora, if any of your previously developed applications aren't showing in the `workspace` directory, you can still migrate the apps over.
+After updating the extension to version `v1.2.x`, please follow the steps below to move over any applications you were previously working on:
 
-Inside the old `pythagora-core-backup-xxx-xxx-xx` directory where you previously had Pythagora's core files installed, manually copy the `pythagora.db` file. Paste the old `pythagora.db` file inside the new `pythagora-core` directory, replacing the default `pythagora.db` file in the new `pythagora-core` directory.
+1 - Go to the directory where you have Pythagora installed and open the directory. You can find where Pythagora is installed by going to Pythagora's Settings in the section `GPT Pilot path`.
+
+2 - Go to the `pythagora-core-backup-xxx-xxx-xx` directory where you previously had Pythagora's core files installed
+
+3 - Manually copy the `pythagora.db` file. 
+
+4 - Go to the `pythagora-core` directory.
+
+5 - Go to the `data` directory.
+
+6 - Go to the `database` directory.
+
+7 - Paste the old `pythagora.db` file inside the `database` directory, replacing the default `pythagora.db` file.
+
+Your applications should load now when you click the `Load App` button inside of Pythagora.
+
 
 ## Running Your App Locally via the Command Line
 
