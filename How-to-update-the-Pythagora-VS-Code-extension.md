@@ -26,6 +26,8 @@ After updating the extension to version `v1.2.x`, please follow the steps below 
 
 3 - Manually copy the `pythagora.db` file. 
 
+Note: Depending on which version of Pythagora you have installed, this file might be in the parent `pythagora-core-backup-xxx-xxx-xx` directory. On later versions of the extension, this file will be inside `pythagora-core-backup-xxx-xxx-xx` -> `data`, `database`.
+
 4 - Go to the `pythagora-core` directory.
 
 5 - Go to the `data` directory.
