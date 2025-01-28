@@ -64,7 +64,7 @@ Switching between local and cloud development is simple:
 
 ## Databases
 
-Pythagora uses MongoDB to manage application data. Database handling varies based on your development setup:
+When building an application with Pythagora, MongoDB is used to manage application data. Database handling varies based on your development setup:
 
 ### Local Development
 - By default, you can run MongoDB directly on your machine and access it via the command line.
