@@ -33,7 +33,7 @@ Cloud development allows Pythagora to handle everything for you in a managed env
   - The main folder: `pythagora-core`
   - Within `pythagora-core`, a subfolder called `workspace` contains your projects:
 
-<img src="https://p135.p2.n0.cdn.zight.com/items/YEu6B0E9/6e00ab53-0ba2-40b1-857a-fafdd2c93ccb.gif?v=e537edf84e8f1a2a3cacbd03f3ffb554" width="800">
+<a href="https://p135.p2.n0.cdn.zight.com/items/YEu6B0E9/6e00ab53-0ba2-40b1-857a-fafdd2c93ccb.gif?source=viewer&v=e537edf84e8f1a2a3cacbd03f3ffb554"><img src="https://p135.p2.n0.cdn.zight.com/items/YEu6B0E9/6e00ab53-0ba2-40b1-857a-fafdd2c93ccb.gif?v=e537edf84e8f1a2a3cacbd03f3ffb554" width="800"></a>
 
 [click to see this gif in a larger window](https://share.zight.com/YEu6B0E9)
 
