@@ -43,6 +43,10 @@ Cloud development allows Pythagora to handle everything for you in a managed env
   1. With the Cloud running, open a terminal in VS Code and you will be connected to your Pythagora instance.
   2. Use command-line commands to navigate the directory structure: `pythagora/pythagora-core/workspace`.
 
+<img src="https://p135.p2.n0.cdn.zight.com/items/Wnu5qPQW/50ee5c9a-48c3-4cdc-882a-184fd775185b.gif?v=43dd8cf1e5626a8f730c3bd4fc992840" width="600">
+
+[click to see this gif in a larger window](https://share.zight.com/Wnu5qPQW)
+
 ---
 
 ## Switching Between Local and Cloud Development
