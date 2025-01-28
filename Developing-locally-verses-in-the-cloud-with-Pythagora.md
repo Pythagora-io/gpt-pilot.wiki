@@ -39,7 +39,7 @@ Note: In cloud development mode, you don't need to set `GPT Pilot path` as it wi
 
 <a href="https://p135.p2.n0.cdn.zight.com/items/YEu6B0E9/6e00ab53-0ba2-40b1-857a-fafdd2c93ccb.gif?source=viewer&v=e537edf84e8f1a2a3cacbd03f3ffb554"><img src="https://p135.p2.n0.cdn.zight.com/items/YEu6B0E9/6e00ab53-0ba2-40b1-857a-fafdd2c93ccb.gif?v=e537edf84e8f1a2a3cacbd03f3ffb554" width="800"></a>
 
-[click to see this gif in a larger window](https://p135.p2.n0.cdn.zight.com/items/YEu6B0E9/6e00ab53-0ba2-40b1-857a-fafdd2c93ccb.gif?source=viewer&v=e537edf84e8f1a2a3cacbd03f3ffb554"><img src="https://p135.p2.n0.cdn.zight.com/items/YEu6B0E9/6e00ab53-0ba2-40b1-857a-fafdd2c93ccb.gif?v=e537edf84e8f1a2a3cacbd03f3ffb554)
+[click to see this gif in a larger window](https://p135.p2.n0.cdn.zight.com/items/YEu6B0E9/6e00ab53-0ba2-40b1-857a-fafdd2c93ccb.gif?source=viewer&v=e537edf84e8f1a2a3cacbd03f3ffb554")
 
 ### Cloud Development
 - When developing in the cloud, all files are managed by Pythagora’s cloud infrastructure.
