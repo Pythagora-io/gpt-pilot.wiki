@@ -25,7 +25,7 @@ Cloud development allows Pythagora to handle everything for you in a managed env
 
 Note: In cloud development mode, you don't need to set `GPT Pilot path` as it will be set to the cloud by default and will look like this in Pythagora's settings:
 
-<img src="https://p135.p2.n0.cdn.zight.com/items/DOuLmZvk/978988c4-b01a-4e5b-94c9-c6e48feba171.jpg?v=9ec72034a7b5cec12956ccb53744498d" width="600">
+<img src="https://p135.p2.n0.cdn.zight.com/items/DOuLmZvk/978988c4-b01a-4e5b-94c9-c6e48feba171.jpg?v=9ec72034a7b5cec12956ccb53744498d" width="800">
 
 ---
 
