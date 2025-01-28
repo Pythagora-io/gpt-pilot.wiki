@@ -73,7 +73,7 @@ When building an application with Pythagora, MongoDB is used to manage applicati
 
 ### Cloud Development
 - Pythagora manages a MongoDB instance in Pythagora's cloud by default.
-- Access the database via VS Code’s terminal.
+- Access the database via VS Code’s terminal using the command `mongosh`.
 - You can also modify your application's `.env` file to point to:
   1. A MongoDB instance on your local machine.
   2. A MongoDB Atlas database you manage in the cloud (separate from Pythagora's cloud).
