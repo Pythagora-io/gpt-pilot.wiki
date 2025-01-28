@@ -50,7 +50,7 @@ Note: In cloud development mode, you don't need to set `GPT Pilot path` as it wi
 
 <a href="https://p135.p2.n0.cdn.zight.com/items/Wnu5qPQW/50ee5c9a-48c3-4cdc-882a-184fd775185b.gif?source=viewer&v=43dd8cf1e5626a8f730c3bd4fc992840"><img src="https://p135.p2.n0.cdn.zight.com/items/Wnu5qPQW/50ee5c9a-48c3-4cdc-882a-184fd775185b.gif?v=43dd8cf1e5626a8f730c3bd4fc992840" width="800"></a>
 
-[click to see this gif in a larger window](https://share.zight.com/Wnu5qPQW)
+[click to see this gif in a larger window](https://p135.p2.n0.cdn.zight.com/items/Wnu5qPQW/50ee5c9a-48c3-4cdc-882a-184fd775185b.gif?source=viewer&v=43dd8cf1e5626a8f730c3bd4fc992840)
 
 ---
 
