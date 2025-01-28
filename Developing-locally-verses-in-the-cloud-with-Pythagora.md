@@ -72,11 +72,11 @@ When building an application with Pythagora, MongoDB is used to manage applicati
 - Pythagora will prompt you to provide your MongoDB database URL during development. This can also be updated in your application's `.env` file.
 
 ### Cloud Development
-- Pythagora manages a MongoDB instance in the cloud by default.
+- Pythagora manages a MongoDB instance in Pythagora's cloud by default.
 - Access the database via VS Code’s terminal.
-- You can also modify your `.env` file to point to:
-  1. A local MongoDB instance.
-  2. A MongoDB Atlas database you manage in the cloud.
+- You can also modify your application's `.env` file to point to:
+  1. A MongoDB instance on your local machine.
+  2. A MongoDB Atlas database you manage in the cloud (separate from Pythagora's cloud).
 
 ---
 
