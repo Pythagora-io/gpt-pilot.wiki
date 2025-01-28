@@ -44,8 +44,9 @@ Note: In cloud development mode, you don't need to set `GPT Pilot path` as it wi
 ### Cloud Development
 - When developing in the cloud, all files are managed by Pythagora’s cloud infrastructure.
 - To access them:
-  1. With the Cloud running, open a terminal in VS Code and you will be connected to your Pythagora instance.
-  2. Use command-line commands to navigate the directory structure: `pythagora/pythagora-core/workspace`.
+  1. With the Cloud running, open a terminal in VS Code and you will be connected to your instance of Pythagora in the cloud.
+  2. Use command-line commands to navigate the directory structure. 
+  3. Your applications will be stored in the directory `pythagora/pythagora-core/workspace`.
 
 <a href="https://p135.p2.n0.cdn.zight.com/items/Wnu5qPQW/50ee5c9a-48c3-4cdc-882a-184fd775185b.gif?source=viewer&v=43dd8cf1e5626a8f730c3bd4fc992840"><img src="https://p135.p2.n0.cdn.zight.com/items/Wnu5qPQW/50ee5c9a-48c3-4cdc-882a-184fd775185b.gif?v=43dd8cf1e5626a8f730c3bd4fc992840" width="800"></a>
 
