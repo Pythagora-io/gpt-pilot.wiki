@@ -31,6 +31,7 @@ You can use your own API keys from your preferred LLM provider (e.g., OpenAI, An
 - [Install Pythagora VS Code extension here](https://marketplace.visualstudio.com/items?itemName=PythagoraTechnologies.pythagora-vs-code) via the VS Code marketplace
 - [How to upgrade from Pythagora beta to Pythagora v1](https://github.com/Pythagora-io/gpt-pilot/wiki/How-to-upgrade-from-Pythagora-beta-to-Pythagora-v1)
 - [How to get started with Pythagora](https://github.com/Pythagora-io/gpt-pilot/wiki/How-to-get-started-with-Pythagora)
+- [Developing locally verses in the cloud with Pythagora](https://github.com/Pythagora-io/gpt-pilot/wiki/Developing-locally-verses-in-the-cloud-with-Pythagora)
 - [Using the Pythagora VS Code extension with your own API key](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-the-Pythagora-VS-Code-extension-with-your-own-API-key)
 - [Using MongoDB with Pythagora](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-MongoDB-with-Pythagora)
 - [Changing Pythagora's installation directory](https://github.com/Pythagora-io/gpt-pilot/wiki/Changing-Pythagora's-installation-directory)
