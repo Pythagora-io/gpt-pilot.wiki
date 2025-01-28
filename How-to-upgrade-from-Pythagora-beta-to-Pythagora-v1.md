@@ -1,6 +1,4 @@
-We are excited to announce that Pythagora has officially launched out of beta and version 1 is now available! The rollout for Pythagora v1 is happening over the next few days/weeks, so if you haven't already, [you can sign up for early access here](https://www.pythagora.ai/v1).
-
-Once you sign up, we’ll notify you by email as soon as you've been granted access with instructions on how to setup Pythagora v1. We'll be granting access to users over the coming days/weeks.
+We are excited to announce that Pythagora has officially launched out of beta and version 1 is now available! You can head over the [VS Code Marketplace to install the extension](https://marketplace.visualstudio.com/items?itemName=PythagoraTechnologies.pythagora-vs-code)
 
 ### Steps for New Pythagora Users:
 
@@ -8,7 +6,7 @@ If you're new to Pythagora, there are a few steps you'll need to follow once you
 
 1. **Install VS Code**: If you don’t have it installed already, you can download and install it from the [official VS Code website](https://code.visualstudio.com/).
    
-2. **Set Up Python**: You will also need to install a Python version between 3.9 and 3.12 on your local machine. You can find Python installation instructions on the [official Python website](https://www.python.org/downloads/).
+2. **Set Up Python**: You will also need to install a Python version greater than 3.9 on your local machine. You can find Python installation instructions on the [official Python website](https://www.python.org/downloads/).
 
 3. **Install Pythagora v1**: Follow the steps in the welcome email you received to install the new Pythagora v1 extension from the VS Code marketplace.
 
