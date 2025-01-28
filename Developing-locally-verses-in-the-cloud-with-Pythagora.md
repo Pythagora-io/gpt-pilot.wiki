@@ -52,8 +52,8 @@ Cloud development allows Pythagora to handle everything for you in a managed env
 ## Switching Between Local and Cloud Development
 
 Switching between local and cloud development is simple:
-- **Switch to Cloud**: Go to Pythagora's Settings page and click `Use Pythagora on cloud`.
-- **Switch to Local**: Return to the Settings page and click `Use Pythagora locally`.
+- **Switch to Cloud**: Go to [Pythagora's Settings](https://share.zight.com/QwuJmgx1) page and click `Use Pythagora on cloud`.
+- **Switch to Local**: Go to the [Settings page](https://share.zight.com/QwuJmgx1) and click `Use Pythagora locally`.
 
 ---
 
