@@ -12,20 +12,22 @@ After installing the extension, click on the Pythagora icon on the left-hand ext
 <img src="https://p135.p2.n0.cdn.zight.com/items/GGueNK0b/bbde1e54-0147-43a8-96b6-b652828ce9b3.jpg" width="500">
 
 ### Step 1: Create Your Account
-Sign up for your Pythagora account using an email and password or via Google Authentication: 
+Sign up for your Pythagora account using Google Authentication: 
 
-<img src="https://p135.p2.n0.cdn.zight.com/items/6qu1BrWL/8bf5c165-17e3-495c-9a6c-6d8db597f0af.jpg" width="400">
+<img src="https://p135.p2.n0.cdn.zight.com/items/12udgA4b/19eef0d2-01f9-4f1c-8b38-176e3c34bf57.jpg?v=8c65fbe201947c6d0dad91bb40734031" width="400">
 
 ### Step 2: Access Settings
-Access Pythagora's settings by clicking the gear icon or the `Setup GPT Pilot` button:
+Access Pythagora's settings by clicking the gear icon:
 
-<img src="https://p135.p2.n0.cdn.zight.com/items/OAuvrQxq/45bfb795-2bef-4eef-9cdc-4bab6d10c85f.jpg" width="400">
+<img src="https://p135.p2.n0.cdn.zight.com/items/QwuJmgx1/e243e4db-72eb-470b-8c8d-717273867860.jpg?source=viewer&v=8de8e131fcbf6834a4501e7b7732a6c1" width="400">
 
 ### Step 3: Setting Up Pythagora
 
-On the settings page, you can check your current version of Pythagora and GPT Pilot. Here, you'll also see details such as whether Pythagora Pro credits are applied to your account, if an API key is configured, or if a notification indicates "You are out of credit" prompting setup actions.
+On the settings page, you can check your current version of the Pythagora extension and GPT Pilot (the Pythagora Core version number). Here, you'll also see details such as whether Pythagora Pro credits are applied to your account, if an API key is configured, or if a notification indicates "You are out of credit" prompting setup actions.
 
-The `GPT Pilot path` section displays the directory where Pythagora is installed. To change this directory, simply click the `Change` button and select your preferred location:
+The `GPT Pilot path` section displays the directory where Pythagora's Core files are installed. This section will show `/pythagora/` if you're  developing with Pythagora's `Cloud` mode. 
+
+If you chose Pythagora's `Local` development mode, you will need to click the `Change` button to select a new, empty directory on your machine.
 
 <img src="https://p135.p2.n0.cdn.zight.com/items/6qu1BrEN/3c4e1d89-9e4d-4c2c-964d-270ccc3af680.jpg" width="400">
 
