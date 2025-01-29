@@ -34,7 +34,9 @@ If you selected to develop with Pythagora's `Cloud` mode, this section will show
 <img src="https://p135.p2.n0.cdn.zight.com/items/d5uQ9Avp/97b5983c-7209-4037-9c2a-8d6d3e445253.jpg" width="800">
 
 ### Step 4: Manage Your Subscription
-To get started with Pythagora Pro, click the `Subscribe to Pythagora` button. You'll receive an email with setup instructions. Once Pro is activated, restart VS Code and Pythagora should now display that you're on a Pro plan and how many remaining credits your account has.
+To get started with Pythagora Pro, go to the Pythagora's settings page and click the `Upgrade` button. You'll receive an email with setup instructions. Once Pro is activated, restart VS Code and Pythagora should now display that you're on a Pro plan and how many remaining credits your account has.
+
+<img src="https://p135.p2.n0.cdn.zight.com/items/wbuOz6wN/23aeb660-0410-4323-a6ff-1c52d0a473f1.jpg" width="800">
 
 Alternatively, if you prefer using your own API keys from a LLM provider, follow these instructions to [use Pythagora with your own API key](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-the-Pythagora-VS-Code-extension-with-your-own-API-key).
 
