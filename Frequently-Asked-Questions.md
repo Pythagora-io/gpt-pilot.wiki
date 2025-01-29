@@ -33,11 +33,11 @@ Version 1 (v1) of the Pythagora VS Code extension was released in October of 202
 
 ## How do I get access to Pythagora v1?
 
-You can [sign up for access here](https://www.pythagora.ai/v1). To check on the status of your v1 invite, you can [contact us here](https://github.com/Pythagora-io/gpt-pilot/wiki/Contact-Us).
+You can install the extension directly from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=PythagoraTechnologies.pythagora-vs-code).
 
 ## What is Pythagora Pro?
 
-Pythagora Pro is our pay-as-you-go pricing model where you pay upfront for usage. The token costs with Pythagora Pro are the same as the underlying LLMs, just like if you were using your own API keys. 
+Pythagora Pro is our monthly subscription pricing model. The price for the tokens with Pythagora Pro are the same as the underlying LLMs, just like if you were using your own API keys. 
 
 ## What is the pricing if I use my own API key?
 
@@ -45,7 +45,7 @@ If you’re using your own API key(s), the cost will depend on the LLM provider 
 
 ## Which version of Python do I need?
 
-You will need a Python version between 3.9 and 3.13. You can see your current version by running this command in your command line interface tool: 
+If you're developing locally with Pythagora, you will need a Python version between 3.9 and 3.13. You can see your current version by running this command in your command line interface tool: 
 
 ```
 python3 --version
@@ -68,7 +68,7 @@ Please note that *Pythagora* subscription and *OpenAI API/Anthropic* subscriptio
 
 
 ## I start Pythagora/GPT Pilot and get an error like `TypeError: 'type' object is not subscriptable`
-Check that you're running Python version 3.9-3.12. If you have multiple Python installations on your system, GPT Pilot might have picked up the incorrect version. You can check your version with the command `python3 --version` in your CLI.
+Check that you're running Python version 3.9+. If you have multiple Python installations on your system, GPT Pilot might have picked up the incorrect version. You can check your version with the command `python3 --version` in your CLI.
 
 You can fix this by manually setting up Python virtual environment in `gpt-pilot/pilot-env` directory using your preferred version of Python:
 ```
@@ -110,10 +110,6 @@ Pythagora/GPT Pilot sends project files to the LLM. If you have large text files
 * Frontend: Pythagora uses Vite + React, with TypeScript, Shadcn, and Tailwind CSS.
 
 Our dev team rigorously tests using this stack, focusing on web app development. Once we’ve refined the experience with these technologies, we plan to expand support to other languages and frameworks.
-
-## With Pythagora Pro, do my credits expire?
-
-With Pythagora Pro, you’re prepaying for usage so your credits don't expire. Your balance only goes down as you use it, but if you don’t, your money stays put in your account.
 
 ## This rocks! Can I buy you coffee?
 Thanks! The best way to help right now is to tell your friends about Pythagora, star the [GPT Pilot repo](https://github.com/Pythagora-io/gpt-pilot), help spread the word about us, and be active in our Discord community!
