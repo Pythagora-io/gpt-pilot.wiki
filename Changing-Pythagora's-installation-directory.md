@@ -1,4 +1,4 @@
-If you need to change the directory where Pythagora is installed, follow the steps below to seamlessly move your Pythagora setup to a new location without losing your current configurations and projects:
+If you need to change the directory where Pythagora's Core files are installed, follow the steps below to seamlessly move your Pythagora setup to a new location without losing your current configurations and projects:
 
 1. Create a new empty, directory on your computer.
 
