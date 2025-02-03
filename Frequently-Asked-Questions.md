@@ -40,6 +40,7 @@ If you don't find an answer below, [try asking in our Discord community](https:/
 
 ## Troubleshooting
 - [How do I get help with my question/bug/issue?](#how-do-i-get-help-with-my-questionbugissue)
+- [My old projects are missing under the `Load App` menu after updating the Pythagora extension](#my-old-projects-are-missing-under-the-load-app-menu-after-updating-the-pythagora-extension)
 - [I start Pythagora/GPT Pilot and get an error like `TypeError: 'type' object is not subscriptable`](#i-start-pythagoragpt-pilot-and-get-an-error-like-typeerror-type-object-is-not-subscriptable)
 - [I get the following error in the VSCode extension: "No module named dotenv"](#i-get-the-following-error-in-the-vscode-extension-no-module-named-dotenv)
 - [Pythagora/GPT Pilot is very slow and eats tokens like there's no tomorrow, why?](#pythagoragpt-pilot-is-very-slow-and-eats-tokens-like-theres-no-tomorrow-why)
@@ -138,6 +139,8 @@ If you encounter any issues or have questions, you can:
 - Check our [wiki](https://github.com/Pythagora-io/gpt-pilot/wiki) for detailed guides and troubleshooting tips.
 - Join our [Discord community](https://discord.gg/HaqXugmxr9) to ask questions and get support from other users and the Pythagora team.
 - [Contact us directly](https://github.com/Pythagora-io/gpt-pilot/wiki/Contact-Us) for personalized assistance.
+
+## My old projects are missing under the `Load App` menu after updating the Pythagora extension
 
 ## I start Pythagora/GPT Pilot and get an error like `TypeError: 'type' object is not subscriptable`
 Ensure you're using Python 3.9+. If you have multiple Python installations, make sure Pythagora is using the correct version.
