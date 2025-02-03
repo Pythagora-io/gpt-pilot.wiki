@@ -141,6 +141,7 @@ If you encounter any issues or have questions, you can:
 - [Contact us directly](https://github.com/Pythagora-io/gpt-pilot/wiki/Contact-Us) for personalized assistance.
 
 ## My old projects are missing under the `Load App` menu after updating the Pythagora extension
+If you’ve upgraded from an older version of Pythagora, you may need to migrate your old projects. Follow the steps in the [Migrating Old Projects](https://github.com/Pythagora-io/gpt-pilot/wiki/How-to-update-the-Pythagora-VS-Code-extension#migrating-old-projects) section of our wiki.
 
 ## I start Pythagora/GPT Pilot and get an error like `TypeError: 'type' object is not subscriptable`
 Ensure you're using Python 3.9+. If you have multiple Python installations, make sure Pythagora is using the correct version.
