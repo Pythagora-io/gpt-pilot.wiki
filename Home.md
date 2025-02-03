@@ -41,7 +41,6 @@ You can use your own API keys from your preferred LLM provider (e.g., OpenAI, An
 - [GPT Pilot Repo](https://github.com/Pythagora-io/gpt-pilot)
 - [Using GPT Pilot with OpenAI](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-GPT-Pilot-with-OpenAI)
 - [Using GPT Pilot with Anthropic](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-GPT-Pilot-with-Anthropic-models)
-- [Using GPT Pilot with frontend frameworks](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-GPT-Pilot-with-frontend-frameworks)
 - [Using GPT Pilot with local LLMs](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-GPT%E2%80%90Pilot-with-Local-LLMs)
 
 ## Building Applications
