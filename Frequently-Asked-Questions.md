@@ -1,3 +1,5 @@
+# Pythagora FAQ
+
 These are some of the most frequently asked questions about Pythagora. There's additional articles in [our wiki](https://github.com/Pythagora-io/gpt-pilot/wiki). If you're new to Pythagora, check out the YouTube playlist [How to use Pythagora Like a Pro](https://www.youtube.com/watch?v=HIIHx0kErPc&list=PLbi3WiEeXr2wdppQ575zSLbcORou-Lxd1). There's additional help videos on our [YouTube channel](https://www.youtube.com/@pythagoraa).
 
 If you don't find an answer below, [try asking in our Discord community](https://discord.gg/HaqXugmxr9) or you can [contact us here](https://github.com/Pythagora-io/gpt-pilot/wiki/Contact-Us).
@@ -24,6 +26,17 @@ If you don't find an answer below, [try asking in our Discord community](https:/
 - [The Pythagora VSCode extension asks me to log in? What am I logging into?](#the-pythagora-vscode-extension-asks-me-to-log-in-what-am-i-logging-into)
 - [How do I set up Pythagora using third-party API keys?](#how-do-i-set-up-pythagora-using-third-party-api-keys)
 - [I entered my API key but I get "you don't have access to gpt-4" or "openai model not found" error](#i-entered-my-api-key-but-i-get-you-dont-have-access-to-gpt-4-or-openai-model-not-found-error)
+- [How do I upgrade from Pythagora beta to Pythagora v1?](#how-do-i-upgrade-from-pythagora-beta-to-pythagora-v1)
+- [How do I get started with Pythagora?](#how-do-i-get-started-with-pythagora)
+- [Developing locally vs. in the cloud with Pythagora](#developing-locally-vs-in-the-cloud-with-pythagora)
+- [Using MongoDB with Pythagora](#using-mongodb-with-pythagora)
+- [Changing Pythagora's installation directory](#changing-pythagoras-installation-directory)
+- [How to update the Pythagora VS Code extension](#how-to-update-the-pythagora-vs-code-extension)
+
+## Building Applications
+- [How to write a good initial project description](#how-to-write-a-good-initial-project-description)
+- [Initial project description examples](#initial-project-description-examples)
+- [Pythagora App Lab](#pythagora-app-lab)
 
 ## Troubleshooting
 - [How do I get help with my question/bug/issue?](#how-do-i-get-help-with-my-questionbugissue)
@@ -51,16 +64,18 @@ You can install the extension directly from the [VS Code Marketplace](https://ma
 # Pricing & Subscription
 
 ## What is Pythagora Pro?
-Pythagora Pro is our monthly subscription pricing model. You can view our [pricing info on our homepage](https://www.pythagora.ai).
+Pythagora Pro is our monthly subscription pricing model. You can view our [pricing info on our homepage](https://www.pythagora.ai). Pythagora Pro is optimized for builders and makers, offering a user-friendly experience without the need for manual configuration. With Pro, you also gain access to **Pythagora Chat**, which allows you to ask questions about your application, as the chat understands the context of your app.
 
 ## What is the pricing if I use my own API key?
-If you’re using your own API key(s), the cost will depend on the LLM provider(s) and model(s) you choose.
+If you’re using your own API key(s), the cost will depend on the LLM provider(s) and model(s) you choose. You can use your own API keys from providers like OpenAI, Anthropic, or local LLMs. If you run Pythagora using your own API keys, a Pythagora Pro subscription isn’t required; however, you may incur costs from your chosen LLM provider.
 
 # Technical Requirements & Compatibility
 
 ## Which version of Python do I need?
 Pythagora requires Python version between 3.9 and 3.13. Check your version by running:
+
 ```
+python --version
 python3 --version
 ```
 
@@ -76,7 +91,7 @@ Our dev team rigorously tests using this stack, focusing on web app development.
 # Installation & Setup
 
 ## The Pythagora VSCode extension asks me to log in? What am I logging into?
-This is separate from your OpenAI or Anthropic account. We're building a cloud version of Pythagora, so the extension requires a login for access control.
+We're building a cloud version of Pythagora, so the extension requires a login for access control. This is separate from your OpenAI or Anthropic account. 
 
 ## How do I set up Pythagora using third-party API keys?
 * [Using the Pythagora VS Code extension with your own API key](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-the-Pythagora-VS-Code-extension-with-your-own-API-key)
@@ -85,7 +100,36 @@ This is separate from your OpenAI or Anthropic account. We're building a cloud v
 * [Using GPT Pilot with local LLMs](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-GPT%E2%80%90Pilot-with-Local-LLMs)
 
 ## I entered my API key but I get "you don't have access to gpt-4" or "openai model not found" error
-Ensure you have a paid subscription to OpenAI's api and/or Anthropic's api. Check your access at [OpenAI API Playground](https://platform.openai.com/playground/).
+Ensure you have a paid subscription to OpenAI's API and/or Anthropic's API. Check your access at [OpenAI API Playground](https://platform.openai.com/playground/).
+
+## How do I upgrade from Pythagora beta to Pythagora v1?
+To upgrade from the beta version to Pythagora v1, follow the instructions in our [wiki guide](https://github.com/Pythagora-io/gpt-pilot/wiki/How-to-upgrade-from-Pythagora-beta-to-Pythagora-v1).
+
+## How do I get started with Pythagora?
+For a step-by-step guide on getting started with Pythagora, check out our [wiki article](https://github.com/Pythagora-io/gpt-pilot/wiki/How-to-get-started-with-Pythagora).
+
+## Developing locally vs. in the cloud with Pythagora
+Learn about the differences between developing locally and in the cloud with Pythagora in our [wiki guide](https://github.com/Pythagora-io/gpt-pilot/wiki/Developing-locally-verses-in-the-cloud-with-Pythagora).
+
+## Using MongoDB with Pythagora
+For instructions on using MongoDB with Pythagora, refer to our [wiki guide](https://github.com/Pythagora-io/gpt-pilot/wiki/Using-MongoDB-with-Pythagora).
+
+## Changing Pythagora's installation directory
+To change the installation directory for Pythagora, follow the steps in our [wiki guide](https://github.com/Pythagora-io/gpt-pilot/wiki/Changing-Pythagora's-installation-directory).
+
+## How to update the Pythagora VS Code extension
+For instructions on updating the Pythagora VS Code extension, check out our [wiki guide](https://github.com/Pythagora-io/gpt-pilot/wiki/How-to-update-the-Pythagora-VS-Code-extension).
+
+# Building Applications
+
+## How to write a good initial project description
+A well-written project description is key to getting the best results from Pythagora. Learn how to write a good initial project description in our [wiki guide](https://github.com/Pythagora-io/gpt-pilot/wiki/How-to-write-a-good-initial-project-description).
+
+## Initial project description examples
+For examples of good initial project descriptions, check out our [wiki article](https://github.com/Pythagora-io/gpt-pilot/wiki/Initial-project-description-examples).
+
+## Pythagora App Lab
+Explore example applications created with Pythagora in our [Pythagora App Lab](https://github.com/Pythagora-io/gpt-pilot/wiki/Pythagora-App-Lab).
 
 # Troubleshooting
 
