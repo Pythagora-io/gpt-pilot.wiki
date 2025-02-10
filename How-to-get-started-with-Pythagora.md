@@ -5,14 +5,18 @@ If you're a visual learner, [this tutorial is also available in video form](http
 ## Getting Started
 
 ### Step 0: Install Pythagora
-Install the Pythagora VS Code extension from the [VS Code marketplace](https://marketplace.visualstudio.com/items?itemName=PythagoraTechnologies.pythagora-vs-code). If you need help during installation, this [quick YouTube video](https://www.youtube.com/watch?v=30gThyt8T4Y) will guide you through the process. After installing the extension, click on the Pythagora icon on the left-hand extensions sidebar in VS Code:
+Install the Pythagora VS Code extension from the [VS Code marketplace](https://marketplace.visualstudio.com/items?itemName=PythagoraTechnologies.pythagora-vs-code). You can also click on the extension icon in VS Code, then search for 'pythagora', then click the blue 'Install' button:
 
-<img src="https://p135.p2.n0.cdn.zight.com/items/E0uNgA8G/80cd02eb-8dff-4fc4-a35d-1e52c47b9aae.jpg" width="800">
+<img src="https://p135.p2.n0.cdn.zight.com/items/jkujRyvv/db70d5ac-872e-49d0-9b0f-866d9f11f75f.jpg" width="800">
+
+If you need help during installation, this [quick YouTube video](https://www.youtube.com/watch?v=30gThyt8T4Y) will guide you through the process. After installing the extension, click on the Pythagora icon on the left-hand extensions sidebar in VS Code:
+
+<img src="https://p135.p2.n0.cdn.zight.com/items/p9u4ZzyG/acc4344d-dad9-455d-8025-c1c23e197d96.jpg" width="800">
 
 ### Step 1: Create Your Account
 Sign up for your Pythagora account using Google Authentication: 
 
-<img src="https://p135.p2.n0.cdn.zight.com/items/12udgA4b/19eef0d2-01f9-4f1c-8b38-176e3c34bf57.jpg" width="600">
+<img src="https://p135.p2.n0.cdn.zight.com/items/v1uGWy8Q/c7365629-9780-4305-a8e7-986dab7d3bde.jpg" width="800">
 
 ### Step 2: Access Settings
 Access Pythagora's settings by clicking the gear icon:
