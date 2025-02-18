@@ -30,6 +30,9 @@ To setup the Pythagora VS Code extension using your own API key:
   "anthropic": {
     "base_url": "https://api.anthropic.com/",
     "api_key": "sk-your-api-key",
+    "connect_timeout": 60,
+    "read_timeout": 60,
+    "extra": null
 ```
 
 5 - Update the all of the agents in the `agent` section of the `config.json` file so the `provider` and `model` properties contain the correct LLM and model. An example of one agent using Anthropic (note: there may be more than one agent):
@@ -40,6 +43,9 @@ To setup the Pythagora VS Code extension using your own API key:
       "provider": "anthropic",
       "model": "claude-3-5-sonnet-20240620",
       "temperature": 0.5
+      "connect_timeout": 60,
+      "read_timeout": 60,
+      "extra": null
     },
 ```
 
