@@ -2,9 +2,9 @@ If you need to change the directory where Pythagora's Core files are installed, 
 
 1. Create a new empty, directory on your computer.
 
-2. Go to [Pythagora's settings page](https://share.zight.com/QwuJmgx1) and find the `GPT Pilot path` section. Click `Change` and select the new directory created in step #1: 
+2. Go to [Pythagora's settings page](https://share.zight.com/QwuJmgx1) and find the `Pythagora Core path` section. Click `Change` and select the new directory created in step #1: 
 
-<img src="https://p135.p2.n0.cdn.zight.com/items/ApuoKLjx/0f4bdf98-4b9f-4db4-b919-f9c624a3a397.jpg" width="400">
+<img src="https://p135.p2.n0.cdn.zight.com/items/geuDewGg/f874b64c-21e7-4220-adc9-ab8f2fce4d38.jpg" width="400">
 
 3. This action will trigger the installation of the Pythagora core files to the new directory.
 
