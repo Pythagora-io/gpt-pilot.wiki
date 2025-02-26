@@ -9,9 +9,9 @@ Local development means building and running your application directly on your c
 - **Traditional Approach**: Local development has been Pythagora’s default method until recently.
 - **Dependencies**: You'll need to install MongoDB, Python, Node.js, and other dependencies on your machine.
 - **File Storage**: All Pythagora core files and your application will be stored locally in a directory you specify.
-  - To set this up, go to [Pythagora's Settings](https://share.zight.com/QwuJmgx1) page. Under `GPT Pilot path`, click `Change` and select a new, empty directory. This will house all of Pythagora's Core files and your projects.
+  - To set this up, go to [Pythagora's Settings](https://share.zight.com/QwuJmgx1) page. Under `Pythagora Core path`, click `Change` and select a new, empty directory. This will house all of Pythagora's Core files and your projects.
 
-<img src="https://p135.p2.n0.cdn.zight.com/items/ApuoKLjx/0f4bdf98-4b9f-4db4-b919-f9c624a3a397.jpg" width="400">
+<img src="https://p135.p2.n0.cdn.zight.com/items/geuDewGg/f874b64c-21e7-4220-adc9-ab8f2fce4d38.jpg" width="800">
 
 ---
 
@@ -23,7 +23,7 @@ Cloud development allows Pythagora to handle everything for you in a managed env
 - **Cloud-Managed**: All packages, dependencies, and your application are built and managed by Pythagora in the cloud.
 - **Convenience**: Ideal for those who want a quick, streamlined setup without configuring local environments.
 
-Note: In cloud development mode, you don't need to set `GPT Pilot path` as it will be set to the cloud by default and will look like this in Pythagora's settings:
+Note: In cloud development mode, you don't need to set `Pythagora Core path` as it will be set to the cloud by default and will look like this in Pythagora's settings:
 
 <img src="https://p135.p2.n0.cdn.zight.com/items/DOuLmZvk/978988c4-b01a-4e5b-94c9-c6e48feba171.jpg?v=9ec72034a7b5cec12956ccb53744498d" width="800">
 
