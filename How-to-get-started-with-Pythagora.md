@@ -35,7 +35,7 @@ On the Pythagora settings page, the `GPT Pilot path` section displays the direct
 
 If you selected to develop with Pythagora's `Cloud` mode, this section will show `/pythagora/`. If you chose Pythagora's `Local` development mode, you will need to click the `Change` button to select a new, empty directory on your machine.
 
-<img src="https://p135.p2.n0.cdn.zight.com/items/d5uQ9Avp/97b5983c-7209-4037-9c2a-8d6d3e445253.jpg" width="800">
+<img src="https://p135.p2.n0.cdn.zight.com/items/geuDewGg/f874b64c-21e7-4220-adc9-ab8f2fce4d38.jpg" width="800">
 
 ### Step 4: Manage Your Subscription
 To get started with Pythagora Pro, go to the Pythagora's settings page and click the `Upgrade` button. You'll receive an email with setup instructions. Once Pro is activated, restart VS Code and Pythagora should now display that you're on a Pro plan and how many remaining credits your account has.
