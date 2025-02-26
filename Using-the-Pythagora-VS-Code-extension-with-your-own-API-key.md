@@ -4,7 +4,7 @@ To setup the Pythagora VS Code extension using your own API key:
 
 1 - Open the directory where you installed the Pythagora core files. 
 
-* In Local development mode, this directory will be specified by you inside of [Pythagora's settings](https://share.zight.com/QwuJmgx1) underneath `GPT Pilot path`.
+* In Local development mode, this directory will be specified by you inside of [Pythagora's settings](https://share.zight.com/QwuJmgx1) underneath `Pythagora Core path`.
 
 * In Cloud development mode, open a new `Terminal` tab directly inside of VS Code (as opposed to using a separate command line application). Navigate to `/pythagora/pythagora-core`.
 
