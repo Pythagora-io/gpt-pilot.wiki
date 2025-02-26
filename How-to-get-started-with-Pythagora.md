@@ -31,7 +31,7 @@ On the settings page, you can check your current version of the Pythagora extens
 
 You will be asked if you will like to develop with Pythagora's `Local` or `Cloud` development mode. [This article explains more about both development options](https://github.com/Pythagora-io/gpt-pilot/wiki/Developing-locally-verses-in-the-cloud-with-Pythagora). 
 
-On the Pythagora settings page, the `GPT Pilot path` section displays the directory where Pythagora's Core files are installed. 
+On the Pythagora settings page, the `Pythagora Core path` section displays the directory where Pythagora's Core files are installed. 
 
 If you selected to develop with Pythagora's `Cloud` mode, this section will show `/pythagora/`. If you chose Pythagora's `Local` development mode, you will need to click the `Change` button to select a new, empty directory on your machine.
 
