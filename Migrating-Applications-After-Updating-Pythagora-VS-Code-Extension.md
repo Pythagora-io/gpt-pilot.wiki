@@ -2,7 +2,7 @@ After updating your Pythagora VS Code extension, follow these steps to migrate a
 
 1. **Open Your Pythagora Core Installation Directory**  
    - Open VS Code and navigate to Pythagora's Settings page.  
-   - Find the `GPT Pilot path` to identify the directory where the Pythagora core files are installed.  
+   - Find the `Pythagora Core path` to identify the directory where the Pythagora core files are installed.  
    - *(Need help? [View Pythagora Settings](https://share.zight.com/QwuJmgx1))*  
 
 2. **Locate the Backup Directory**  
