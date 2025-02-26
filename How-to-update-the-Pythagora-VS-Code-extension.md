@@ -20,7 +20,7 @@ Any projects you were previously working on before updating are automatically ad
 
 After updating the extension to version `v1.2.x`, please follow the steps below to move over any applications you were previously working on:
 
-1 - Go to the directory where you have Pythagora installed and open the directory. You can find where Pythagora is installed by going to Pythagora's Settings in the section `GPT Pilot path`.
+1 - Go to the directory where you have Pythagora installed and open the directory. You can find where Pythagora is installed by going to Pythagora's Settings in the section `Pythagora Core path`.
 
 2 - Go to the `pythagora-core-backup-xxx-xxx-xx` directory where you previously had Pythagora's core files installed
 
