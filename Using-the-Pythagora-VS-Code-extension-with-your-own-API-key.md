@@ -59,6 +59,8 @@ Note: Double-check the LLM's official documentation to ensure you have the corre
 
 Note: In your own `config.json` file, be sure to only edit the `llm` and `agent` sections. The remaining sections contain data unique to your installation, such as the installation directory in the `prompt` section, etc.
 
+**If you copy/paste the entire example code into your own `config.json` file it will not work properly.**
+
 ```json
 {
   "llm": {
@@ -151,7 +153,7 @@ Note: In your own `config.json` file, be sure to only edit the `llm` and `agent`
   },
   "prompt": {
     "paths": [
-      "/Users/pythagora-core/core/prompts"
+      "/Users/Py-example-user/pythagora-core/core/prompts"
     ]
   },
   "log": {
@@ -168,7 +170,7 @@ Note: In your own `config.json` file, be sure to only edit the `llm` and `agent`
   },
   "fs": {
     "type": "local",
-    "workspace_root": "/Users/pythagora-core/workspace",
+    "workspace_root": "/Users/Py-example-user/pythagora-core/workspace",
     "ignore_paths": [
       ".git",
       ".gpt-pilot",
