@@ -6,7 +6,7 @@ We also just launched Pythagora v1. For more info, please read [How to upgrade f
 
 ## Overview
 
-- **Pythagora**: A powerful [VS Code extension](https://marketplace.visualstudio.com/items?itemName=PythagoraTechnologies.gpt-pilot-vs-code) built on top of GPT Pilot, designed to simplify app development.
+- **Pythagora**: A powerful [VS Code extension](https://marketplace.visualstudio.com/items?itemName=PythagoraTechnologies.pythagora-vs-code) built on top of GPT Pilot, designed to simplify app development.
 - **GPT Pilot**: The open-source core technology that powers Pythagora, available for exploration and customization.
 
 ## Getting Started
